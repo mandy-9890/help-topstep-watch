@@ -917,3 +917,26 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  A static Maximum Loss Limit is a fixed loss floor. It does not trail up with the account balance like standard Trading Combines. You can learn more about different types of Maximum Loss Limits here .
 ```
 
+## 2026-11-30T18:08:25Z — CHANGED: Quantower Connection Instructions
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284179-quantower-connection-instructions
+- Page updated: `2026-06-18T14:47:55Z` → `2026-06-18T14:47:55Z`
+
+```diff
+--- before (2026-11-23T15:15:48Z)
++++ after (2026-11-30T18:08:25Z)
+@@ -5,4 +5,11 @@
+ No API access required — just your TopstepX™ credentials.
+ If prompted to install .NET Framework during setup, allow the installation.
++Quantower uses your original TopstepX login, not your new Dashboard login.
++​
++As of November 2026, your TopstepX login matches your Topstep Dashboard credentials. Quantower hasn’t changed: sign in with your TopstepX username and the TopstepX password you used before this update.
++​
++If you can’t sign in, reset your TopstepX password here .
++​
++​ Tip: Open the reset link in an incognito window. Otherwise, you may be redirected to the new Universal Login page.
+ Installing Quantower for the First Time
+ Download Quantower and click Extract when prompted. The platform launches with DX Feed by default — leave it.
+```
+
