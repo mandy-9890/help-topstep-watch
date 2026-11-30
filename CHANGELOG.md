@@ -940,3 +940,62 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Download Quantower and click Extract when prompted. The platform launches with DX Feed by default — leave it.
 ```
 
+## 2026-11-30T19:48:53Z — CHANGED: What is the Maximum Loss Limit?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit
+- Page updated: `2026-11-23T16:34:38Z` → `2026-11-23T16:34:38Z`
+
+```diff
+--- before (2026-11-23T15:15:55Z)
++++ after (2026-11-30T19:48:53Z)
+@@ -16,5 +16,5 @@
+ Static
+ | Never moves. Stays at the same level no matter how much your balance grows.
+-All of Topstep’s original products use a trailing MLL. An account uses a static MLL only if its parameters say so. See Topstep Labs , Topstep Limited Products , and Trading Combine® Parameters .
++All of Topstep’s original products use a trailing MLL. An account uses a static MLL only if its parameters say so. See Topstep Labs , Topstep Challenges , and Trading Combine® Parameters .
+ 📺 Watch: How the Maximum Loss Limit works
+ In the Trading Combine
+@@ -66,5 +66,5 @@
+ Starter & Launchpad Challenges
+ | $100
+-$500K Challenge
++$500 Challenge
+ | $200
+ $1.5K Challenge
+```
+
+## 2026-11-30T19:49:22Z — CHANGED: Topstep Community
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8703714-topstep-community
+- Page updated: `2026-10-15T17:54:17Z` → `2026-10-15T17:54:17Z`
+
+```diff
+--- before (2026-11-23T15:16:19Z)
++++ after (2026-11-30T19:49:22Z)
+@@ -49,4 +49,22 @@
+ ​ My role is incorrect. What do I do?
+ Start by unlinking and re-syncing from your Trader Dashboard. That usually resolves it. If not, contact Trader Support.
++Discord State Roles
++​ State channels are live. There's now a channel for every US state, and a role to get you in. Open your Topstep profile, find your linked Discord, and turn on Show my state in Discord . It uses the state on your profile address, stays off until you turn it on, and you can switch it off any time. Then find your state in the sidebar and say hi.
++​
++Outside the US? Regional channels are on the list. We'll share in Discord when there's a date.
++FAQs
++How do I turn it on and off?
++Visit your Topstep profile > Settings > Link Discord > Show my state in Discord . You can turn it on and off from there. The role will update at the next sync.
++​
++​ I moved, what should I do?
++Update the address in your Topstep profile and it will sync. If it doesn't sync after a few minutes, unlink and relink your Discord to update the address.
++Why don't I see my state channel?
++You may not have your Discord profile linked, or your state entered correctly on your Topstep profile. Follow the steps above to ensure everything is set up. If you still don't see it, know that only US addresses are supported right now. If you still have trouble, reach out in Discord or contact support !
++​ Who can see my state?
++Anyone who can see your roles in the server. State level only.
++Why US only, and when are other regions coming?
++Regional channels are on the list, but we don't have an exact timeframe. We'll share in Discord when there's a date.
++Can I share setups in my state channel?
++No. Community rules on signals and selling apply in every channel.
+ Reddit — r/TopstepCommunity
+ The new trading floor. Topstep's first home on Reddit — and the official one.
+```
+
