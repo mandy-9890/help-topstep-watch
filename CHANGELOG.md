@@ -1037,3 +1037,8 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Who can use a referral code?
 ```
 
+## 2026-12-01T20:44:58Z — ADDED: Topstep Limited Products
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/18515544-topstep-limited-products
+
