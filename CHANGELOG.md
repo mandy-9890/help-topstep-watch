@@ -999,3 +999,23 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  The new trading floor. Topstep's first home on Reddit — and the official one.
 ```
 
+## 2026-12-01T15:44:26Z — CHANGED: Topstep Program
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/collections/5836609-topstep-program
+- Page updated: `2026-06-17T14:16:18Z` → `2026-06-17T14:16:18Z`
+
+```diff
+--- before (2026-11-23T15:16:28Z)
++++ after (2026-12-01T15:44:26Z)
+@@ -20,6 +20,7 @@
+ Topstep Program
+ Trading Combine | Express Funded Account | Live Funded Account
+-21 articles
++22 articles
+ I've been banned. What are my options?
++Topstep Limited Products
+ Topstep Challenges
+ Topstep Challenges
+```
+
