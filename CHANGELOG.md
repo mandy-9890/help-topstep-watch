@@ -1042,3 +1042,49 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
 - Site: `topstep`
 - URL: https://help.topstep.com/en/articles/18515544-topstep-limited-products
 
+## 2026-12-02T03:15:18Z — CHANGED: Topstep Limited Products
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/18515544-topstep-limited-products
+- Page updated: `2026-12-01T15:48:23Z` → `2026-12-01T15:48:23Z`
+
+```diff
+--- before (2026-12-01T20:44:58Z)
++++ after (2026-12-02T03:15:18Z)
+@@ -82,5 +82,5 @@
+ $1,499, one time (subject to taxes). No Rebills, no Resets. The Responsible Trading Discount does not apply.
+ What happens after I pass?
+-You move to an Express Funded Account (XFA) with a free activation, on the Standard path.
++You move to an Express Funded Account (XFA) with a free activation, on the Standard path. Please note: Traders in an Live Funded Account cannot activate Express Funded Accounts.
+ How do Payouts work?
+ You can request up to $50,000 per Payout, up to $150,000 total. To be eligible for a Payout, you need 5 winning days of $2,000 or more. There is no limit to the number of Payouts you can request, aside from the $150,000 total Payout cap.
+@@ -88,4 +88,6 @@
+ Does the $500K Trading Combine lead to a Live Funded Account® (LFA)?
+ No. The $500K Trading Combine has no path to a Live Funded Account.
++If I'm already in an Live Funded Account can I still purchase?
++Just like regular Trading Combines, you can purchase the $500K Trading Combine, but you cannot activate an Express Funded Account if you have a Live Funded Account.
+ Is this a limited release and can I buy more than 1?
+ Yes, this release is limited availability; first come, first served. New units unlock monthly, and once a month’s spots are sold, it’s no longer available for purchase until the next monthly release. You can buy 1 per Trader, per calendar month, and you can hold only 1 $500K Trading Combine account at a time. The Express Funded Account (XFA) counts toward that limit.
+```
+
+## 2026-12-02T03:15:44Z — CHANGED: Economic Releases
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284211-economic-releases
+- Page updated: `2026-11-10T22:13:54Z` → `2026-11-10T22:13:54Z`
+
+```diff
+--- before (2026-11-23T15:16:01Z)
++++ after (2026-12-02T03:15:44Z)
+@@ -26,7 +26,7 @@
+ FAQs
+ What causes slippage during economic releases?
+-Rapid price movement and low liquidity make it hard to fill orders at your expected price. The bigger the release, the more pronounced the slippage risk.
++Rapid price movement and low liquidity make it hard to fill orders at your expected price. The bigger the release, the more pronounced the slippage risk. Slippage can occur in both simulated and live trading environments. During volatile market conditions or economic releases, prices may move multiple ticks in fractions of a second, leading to fills beyond the intended stop-loss level.
+ How can I minimize slippage?
+-Monitor economic calendars so you know what's coming. Reduce position sizes during volatile events. Use limit orders instead of market orders. Or sit it out — sometimes that's the best trade. Check out the Risk Adjustments: High Risk/High Volatility article to learn more.
++Monitor economic calendars so you know what's coming. Reduce position sizes during volatile events. Use limit orders instead of market orders. Or sit it out — sometimes that's the best trade. Check out the Risk Adjustments: High Risk/High Volatility article to learn more. Consider enabling Auto-OCO Brackets in the TopstepX platform under Settings → Risk Settings . Additionally, check the economic calendar in the Trader Hub for high-impact events, indicated by red dots or lightning bolts, to avoid trading during these periods if you wish to reduce exposure to slippage.
+ Does Topstep adjust accounts for slippage losses?
+ No. Slippage is a normal market condition. Topstep doesn't make account adjustments for losses attributable to it.
+```
+
