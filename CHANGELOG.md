@@ -1088,3 +1088,62 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  No. Slippage is a normal market condition. Topstep doesn't make account adjustments for losses attributable to it.
 ```
 
+## 2026-12-03T02:49:28Z — CHANGED: What is a Pro Account?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14645398-what-is-a-pro-account
+- Page updated: `2026-09-11T16:57:14Z` → `2026-12-02T17:35:24Z`
+
+```diff
+--- before (2026-11-23T15:15:14Z)
++++ after (2026-12-03T02:49:28Z)
+@@ -4,5 +4,5 @@
+ Traders are limited to 1 Pro Account at a time.
+ 2. Account size (if you have multiple XFAs)
+-Size is based on the average of all open Express Funded Account (XFA) sizes, rounded up to the nearest standard size.
++Size is based on the average of open Express Funded Account (XFA) sizes that have taken a Payout, rounded up to the nearest standard size.
+ Example: 2 × $50K + $100K + $150K = $87,500 average → rounds up to $100K Pro Account
+ 3. Starting balance
+```
+
+## 2026-12-03T02:49:37Z — CHANGED: Topstep Limited Products
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/18515544-topstep-limited-products
+- Page updated: `2026-12-01T15:48:23Z` → `2026-12-01T22:12:09Z`
+
+```diff
+--- before (2026-12-02T03:15:18Z)
++++ after (2026-12-03T02:49:37Z)
+@@ -89,5 +89,7 @@
+ No. The $500K Trading Combine has no path to a Live Funded Account.
+ If I'm already in an Live Funded Account can I still purchase?
+-Just like regular Trading Combines, you can purchase the $500K Trading Combine, but you cannot activate an Express Funded Account if you have a Live Funded Account.
++Just like regular Trading Combines, you can purchase the $500K Trading Combine, but you cannot trade or activate an Express Funded Account if you have a Live Funded Account.
++What if I'm moved to Live after I already purchased a $500K Trading Combine?
++If you purchase a $500K Trading Combine before being moved to Live, you may keep the account, pass and activate an Express Funded Account, and request Payouts.
+ Is this a limited release and can I buy more than 1?
+ Yes, this release is limited availability; first come, first served. New units unlock monthly, and once a month’s spots are sold, it’s no longer available for purchase until the next monthly release. You can buy 1 per Trader, per calendar month, and you can hold only 1 $500K Trading Combine account at a time. The Express Funded Account (XFA) counts toward that limit.
+```
+
+## 2026-12-03T02:49:53Z — CHANGED: Quantower Connection Instructions
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284179-quantower-connection-instructions
+- Page updated: `2026-11-30T18:06:09Z` → `2026-12-02T15:37:12Z`
+
+```diff
+--- before (2026-11-30T18:08:25Z)
++++ after (2026-12-03T02:49:53Z)
+@@ -9,7 +9,7 @@
+ As of November 2026, your TopstepX login matches your Topstep Dashboard credentials. Quantower hasn’t changed: sign in with your TopstepX username and the TopstepX password you used before this update.
+ ​
+-If you can’t sign in, reset your TopstepX password here .
++If you can’t sign in, reset your TopstepX password here: https://topstepx.com/forgot-password
+ ​
+-​ Tip: Open the reset link in an incognito window. Otherwise, you may be redirected to the new Universal Login page.
++​ Tip: We recommend signing out of Topstep, then pasting that link directly into a new browser (or incognito browser), with no other Topstep tabs open. It's important you see the TopstepX in the URL. Otherwise, you may be redirected to the Topstep Dashboard login page.
+ Installing Quantower for the First Time
+ Download Quantower and click Extract when prompted. The platform launches with DX Feed by default — leave it.
+```
+
