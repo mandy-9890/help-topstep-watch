@@ -1147,3 +1147,21 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Download Quantower and click Extract when prompted. The platform launches with DX Feed by default — leave it.
 ```
 
+## 2026-12-04T03:44:41Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-11-18T21:59:20Z` → `2026-12-03T16:04:42Z`
+
+```diff
+--- before (2026-11-23T15:15:12Z)
++++ after (2026-12-04T03:44:41Z)
+@@ -103,5 +103,5 @@
+ The Lead account must have the lowest Maximum Position Size (MPS) of all accounts in the group. Running a 50K, 100K, and 150K? The 50K is your Lead.
+ If your Lead and Follower accounts are at different Scaling Plan tiers — meaning their margin requirements differ — the Trade Copier may disconnect automatically at the start of a new trading day. Always verify your copy trading settings at the start of each session.
+-Trade copying is only available for Trading Combine® and Express Funded Account® accounts. Live Funded Account® accounts cannot use the Trade Copier.
++Trade copying is only available for Trading Combine®, Express Funded Account® and Challenge accounts. Live Funded Account® accounts cannot use the Trade Copier.
+ Filled orders on Follower accounts only appear in the Order Log after they're filled — not when placed.
+ While a Follower account is connected, you can't trade it directly. If the order buttons are greyed out, the account is still linked. Remove it in Settings to trade it independently.
+```
+
