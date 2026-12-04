@@ -1165,3 +1165,21 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  While a Follower account is connected, you can't trade it directly. If the order buttons are greyed out, the account is still linked. Remove it in Settings to trade it independently.
 ```
 
+## 2026-12-04T21:45:11Z — CHANGED: What is a Pro Account?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14645398-what-is-a-pro-account
+- Page updated: `2026-12-02T17:35:24Z` → `2026-12-04T16:18:44Z`
+
+```diff
+--- before (2026-12-03T02:49:28Z)
++++ after (2026-12-04T21:45:11Z)
+@@ -17,5 +17,5 @@
+ | $30,000
+ 4. Maximum Loss Limit (MLL)
+-The Maximum Loss Limit in a Pro Account mirrors the Express Funded Account ® (XFA) Maximum Loss Limit.
++The Maximum Loss Limit in a Pro Account mirrors the Live Funded Account ® Maximum Loss Limit.
+ 5. Daily Loss Limit (DLL)
+ Pro Account Size
+```
+
