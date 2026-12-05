@@ -1183,3 +1183,58 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Pro Account Size
 ```
 
+## 2026-12-05T03:13:56Z — CHANGED: TopstepX™ API Access
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/11187768-topstepx-api-access
+- Page updated: `2026-09-17T14:57:17Z` → `2026-09-17T14:57:17Z`
+
+```diff
+--- before (2026-11-23T15:14:51Z)
++++ after (2026-12-05T03:13:56Z)
+@@ -103,4 +103,6 @@
+ Can I use the ProjectX API if I'm in a Live Funded Account?
+ No, Live funded accounts are not allowed to trade through the ProjectX API. The API Gateway is built for the simulated environment and isn't available on Live.
++Can I use TopstepX while my API client or bot is running?
++Yes. Your API-key session can stream market data while you use TopstepX in your browser. Each one has its own market-data stream.
+ Troubleshooting
+ Error creating key: User lacks subscription
+@@ -112,2 +114,4 @@
+ My requests are being rejected after they worked earlier
+ Session tokens expire. Confirm your client refreshes its token rather than reusing an old one. If you're being rate limited, back off and retry.
++My market data stopped but my session is still connected.
++Another API-key session for your user connected to MarketHub and took over the market-data stream. Open a new MarketHub connection and subscribe again. If new connections return HTTP 429, close connections you no longer use.
+```
+
+## 2026-12-05T03:14:10Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-12-03T16:04:42Z` → `2026-12-03T16:04:42Z`
+
+```diff
+--- before (2026-12-04T03:44:41Z)
++++ after (2026-12-05T03:14:10Z)
+@@ -30,6 +30,11 @@
+ Concurrent Sessions Limit
+ Concurrent Sessions Limit
+-Exchange regulations limit your access to one concurrent user session across all devices (PC, mobile, etc.). Logging into a new device will automatically disconnect your previous session.
+-Note: You can open multiple browser windows or tabs simultaneously, provided they are all running on the same device and using the same browser version.
++Live market data on one device Exchange regulations limit live market data to one device or browser at a time. If you sign in on a second device, your first device stays signed in, but its live market data pauses. You will see the message "Market data is live on another device.”
++While market data is paused on a device:
++Quotes, charts, and profit and loss show as paused.
++You cannot place new orders or edit orders from that device.
++You can still close open positions and cancel working orders. To bring live market data back to a device, click "Stream live market data on this device."
++Market data then pauses on the other device
++Note: You can open multiple browser windows or tabs at the same time, provided they all run on the same device and in the same browser.
+ Contract Rollover
+ Contract Rollover
+@@ -44,5 +49,5 @@
+ Delete Layout removes a saved layout you don't need anymore.
+ Multiple windows: Pop out multiple windows by clicking the double-square icon in the top-right corner. Once a new window or tab opens, you can maximize individual components (Chart, DOM, Quotes, etc.) by clicking the square icon in the top-right corner of that section. There is no limit to the number of windows you can have open at once.
+-👉 Important: Exchange rules limit you to 1 device/browser at a time — you cannot have it open simultaneously on a PC and a phone, on two different computers, or on two different browsers (like Chrome and Edge) at the same time. You are permitted to have multiple tabs or windows open at once on a single browser.
++👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
+ Extended and Regular Trading Hours Toggle
+ Extended and Regular Trading Hours Toggle
+```
+
