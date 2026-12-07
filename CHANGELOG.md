@@ -1238,3 +1238,21 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Extended and Regular Trading Hours Toggle
 ```
 
+## 2026-12-07T00:33:07Z — CHANGED: Topstep Pricing and Payment Questions
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- Page updated: `2026-12-01T18:37:49Z` → `2026-12-06T19:34:42Z`
+
+```diff
+--- before (2026-12-01T19:04:34Z)
++++ after (2026-12-07T00:33:07Z)
+@@ -111,5 +111,5 @@
+ 1 discount per purchase. No stacking with other promotions.
+ The discount percentage is set by Topstep and can change. Whatever is active on the day you redeem is what applies.
+-🦃 Friendsgiving Promotion: Starting November 16, 2026, through December 7, 2026, your Referral Code will offer 50% off (up from the standard 15%)! You'll also receive a 50% Reward Code for each person who uses your Referral Code. Be sure to generate a new handle-based code to offer and receive 50% off. Please note: This is a temporary promotion!
++🦃 Friendsgiving Promotion: Starting November 16, 2026, through December 31, 2026 at 11:59 PM CT, your Referral Code will offer 50% off (up from the standard 15%)! You'll also receive a 50% Reward Code for each person who uses your Referral Code. Be sure to generate a new handle-based code to offer and receive 50% off. Please note: This is a temporary promotion!
+ FAQs
+ Who can use a referral code?
+```
+
