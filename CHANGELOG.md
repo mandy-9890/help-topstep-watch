@@ -1256,3 +1256,340 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Who can use a referral code?
 ```
 
+## 2026-12-07T17:43:28Z — CHANGED: What is the Focused Trader Program?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10551016-what-is-the-focused-trader-program
+- Page updated: `2026-08-10T19:08:09Z` → `2026-08-10T19:08:09Z`
+
+```diff
+--- before (2026-11-23T15:14:45Z)
++++ after (2026-12-07T17:43:28Z)
+@@ -10,8 +10,8 @@
+ | 6 months
+ | None
+-To request a review from the Risk Team
++To request a review from our Internal Team
+ | 6 months of consistent trading + $10K net LFA profits, or good trading behavior
+ | $10K net LFA profits or good trading behavior
+-👉 For both paths, Risk Team review does not guarantee approval to rejoin the regular program or purchase multiple accounts.
++👉 For both paths, our Internal Teams review does not guarantee approval to rejoin the regular program or purchase multiple accounts.
+ Corrective Path
+ This path is for Traders who haven't followed Topstep's Terms of Use after multiple warnings. It's a final opportunity to prove you can trade within the rules — before permanent removal.
+```
+
+## 2026-12-07T17:43:29Z — CHANGED: Live Funded Account Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10657969-live-funded-account-parameters
+- Page updated: `2026-11-19T21:53:48Z` → `2026-11-19T21:53:48Z`
+
+```diff
+--- before (2026-11-23T15:14:47Z)
++++ after (2026-12-07T17:43:29Z)
+@@ -69,5 +69,5 @@
+ Live Funded Account FAQs
+ Can I decline the invitation to move to Live and stay in my XFA?
+-No. Once the Risk Team determines you're ready, your options are to move to Live or close your Express Funded Account.
++No. Once the Live Team determines you're ready, your options are to move to Live or close your Express Funded Account.
+ How long does it take to create a Live Funded Account?
+ 7 to 10 business days. Topstep will notify you as soon as it's ready.
+```
+
+## 2026-12-07T17:43:32Z — CHANGED: TopstepX™ API Access
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/11187768-topstepx-api-access
+- Page updated: `2026-12-04T22:16:58Z` → `2026-12-04T22:16:58Z`
+
+```diff
+--- before (2026-12-05T03:13:56Z)
++++ after (2026-12-07T17:43:32Z)
+@@ -104,5 +104,5 @@
+ No, Live funded accounts are not allowed to trade through the ProjectX API. The API Gateway is built for the simulated environment and isn't available on Live.
+ Can I use TopstepX while my API client or bot is running?
+-Yes. Your API-key session can stream market data while you use TopstepX in your browser. Each one has its own market-data stream.
++Yes. Your API-key session can stream market data while you use TopstepX in your browser. Each one has its own market-data stream. Only a second API-key session for your user can take over the stream. See My market data stopped streaming, but I’m still signed in .
+ Troubleshooting
+ Error creating key: User lacks subscription
+@@ -114,4 +114,11 @@
+ My requests are being rejected after they worked earlier
+ Session tokens expire. Confirm your client refreshes its token rather than reusing an old one. If you're being rate limited, back off and retry.
+-My market data stopped but my session is still connected.
++My market data stopped but my session is still connected
+ Another API-key session for your user connected to MarketHub and took over the market-data stream. Open a new MarketHub connection and subscribe again. If new connections return HTTP 429, close connections you no longer use.
++My market data stopped streaming, but I’m still signed in
++Another API-key session for your user connected to Market Hub and replaced yours. Your connection receives GatewayMarketDataReplaced and stops getting market data. Subscribe calls return MarketDataSessionReplaced = 4 . Your session stays signed in, and User Hub keeps working.
++Using the TopstepX platform at the same time doesn’t cause this.
++To resume:
++Open a new Market Hub connection.
++Subscribe again.
++Close the old connection.
+```
+
+## 2026-12-07T17:43:33Z — CHANGED: Dynamic Live Risk Expansion
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/11748475-dynamic-live-risk-expansion
+- Page updated: `2026-11-18T18:24:55Z` → `2026-11-18T18:24:55Z`
+
+```diff
+--- before (2026-11-23T15:14:53Z)
++++ after (2026-12-07T17:43:33Z)
+@@ -76,5 +76,5 @@
+ Once an account reaches $100k in net profit, Daily Loss Limits and Maximum Position Sizes align across all account types (as shown in Tier 4+).
+ Net Equity Thresholds for Risk Reductions
+-The Live Team may reduce your Daily Loss Limit and Maximum Position Size if your net equity falls below the thresholds listed here. This can happen even if your account is profitable overall. The review looks at your net equity relative to the threshold, not at whether you are up from where you started. These adjustments are not automatic and are made at Live teams discretion.
++The Live Team may reduce your Daily Loss Limit and Maximum Position Size if your net equity falls below the thresholds listed here. This can happen even if your account is profitable overall. The review looks at your net equity relative to the threshold, not at whether you are up from where you started. These adjustments are not automatic and are made at Live Team's discretion.
+ ​
+ A reduction to your risk parameters may be considered when the net equity of a Live Funded Account dips below:
+@@ -105,10 +105,10 @@
+ Expanded Contract Sizing
+ Traders who demonstrate consistent performance and account stability may request permission to trade more contracts than standard limits.
+-This is not automatic. All requests must be reviewed and approved by the Risk Team.
++This is not automatic. All requests must be reviewed and approved by the Live Team.
+ Eligibility:
+ Tier 4 or higher in the Dynamic Risk Expansion system
+ Minimum $100,000 balance in your Live Funded Account
+ Path to Reduction
+-If your account experiences significant losses from your starting balance, the Risk Team will monitor your performance and may initiate a Shoulder Tap.
++If your account experiences significant losses from your starting balance, the Live Team will monitor your performance and may initiate a Shoulder Tap.
+ Payouts do not count as drawdown. Drawdown is based solely on losses from your Live Funded Account starting balance.
+ Warning: Reckless or undisciplined trading in a Live Funded Account may result in forfeiture of live capital.
+```
+
+## 2026-12-07T17:43:39Z — CHANGED: Risk Adjustments: High Risk/High Volatility
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13613539-risk-adjustments-high-risk-high-volatility
+- Page updated: `2026-11-23T21:01:08Z` → `2026-11-23T21:01:08Z`
+
+```diff
+--- before (2026-11-23T23:05:03Z)
++++ after (2026-12-07T17:43:39Z)
+@@ -129,5 +129,5 @@
+ Temporary : Restrictions remain in place only while volatility levels are elevated
+ Product-specific : Only products experiencing extreme volatility are affected
+-Actively monitored : Our Risk Team continuously evaluates market conditions to determine when normal limits can be reinstated
++Actively monitored : Our Internal Teams continuously evaluates market conditions to determine when normal limits can be reinstated
+ What You Can Still Do
+ Continue trading with adjusted position sizes in affected products
+@@ -249,4 +249,9 @@
+ | Blocked
+ | Capped at 15 micros
++$500K Trading Combine
++| $250,000
++| 15
++| Blocked
++| Capped at 15 micros
+ Express Funded Accounts
+ Express Funded Accounts (XFAs) have margin that scales with balance. This is called the Scaling Plan . See details on your Maximum Position Size when accounting for both Tier 1 News Event restrictions, and the Scaling Plan.
+```
+
+## 2026-12-07T17:43:40Z — CHANGED: What is the Responsible Trading Program?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13620045-what-is-the-responsible-trading-program
+- Page updated: `2026-10-15T16:01:01Z` → `2026-10-15T16:01:01Z`
+
+```diff
+--- before (2026-11-23T15:15:03Z)
++++ after (2026-12-07T17:43:40Z)
+@@ -42,5 +42,5 @@
+ RTP is not a punishment. It is a support-focused program designed to help Traders improve consistency, develop the mindset to manage emotional tilt, and instill trading discipline, all while maintaining access to multiple Express Funded Accounts. In fact, compared to the prior Focused Trader Program, RTP allows more flexibility, not less.
+ Will I always receive a warning before being put in RTP?
+-While warnings will often be sent out first, Topstep reserves the right to send Traders directly to RTP based on the severity of the violation. Traders are only placed into RTP after thorough reviews from our Risk Team. Trading activity is monitored over time, and placement occurs only if we continue to see patterns that suggest unsustainable or high-risk behavior. If you’re put into RTP, you will be notified directly via email.
++While warnings will often be sent out first, Topstep reserves the right to send Traders directly to RTP based on the severity of the violation. Traders are only placed into RTP after thorough reviews from our Internal Teams. Trading activity is monitored over time, and placement occurs only if we continue to see patterns that suggest unsustainable or high-risk behavior. If you’re put into RTP, you will be notified directly via email.
+ How long does RTP last?
+ There's no set timeline — it depends on you. To move through the Responsible Trader Program, here's what needs to happen:
+```
+
+## 2026-12-07T17:43:43Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-11-10T16:10:39Z` → `2026-11-10T16:10:39Z`
+
+```diff
+--- before (2026-11-23T15:15:08Z)
++++ after (2026-12-07T17:43:43Z)
+@@ -21,7 +21,7 @@
+ A Shoulder Tap moves a Live Trader back to a simulated account to reset and rebuild consistency while still being able to take payouts like in an XFA. This is standard risk management at proprietary trading firms.
+ ​
+-It is not a penalty. It's an opportunity for the Risk Team to connect with a trader and help address excessive or extreme trading behaviors that could negatively impact long-term performance.
++It is not a penalty. It's an opportunity for the Live Team to connect with a trader and help address excessive or extreme trading behaviors that could negatively impact long-term performance.
+ When does it happen?
+-A single trade, trading day, or isolated mistake typically won't trigger a Shoulder Tap. Instead, the Risk Team looks for recurring patterns over time, including:
++A single trade, trading day, or isolated mistake typically won't trigger a Shoulder Tap. Instead, the Live Team looks for recurring patterns over time, including:
+ Significant drawdown of seeded capital (excluding profits and bonuses)
+ Patterns of YOLO behavior or lack of discipline, including but not limited to:
+@@ -38,5 +38,5 @@
+ Once in the Shoulder Tap program, you will be given one Shoulder Tap Express Funded Account with a starting balance reflecting your remaining Live capital. This account will follow the standard XFA parameters and Payout Policy You will be limited to one Shoulder Tap XFA to trade. Use it to hone in your performance, take payouts, and make your way back to the big leagues through consistent and disciplined trading.
+ Can I move back to Live?
+-Yes. The Risk Team continues to monitor your account and once consistency and discipline are demonstrated again, you may be moved back to Live through the standard review process. When a Trader is called back up to Live, they will continue trading in their Live Funded Account with the same balance that they had when they were called down. Any seed capital still held in reserve by Topstep will be available to unlock as the Trader reaches the designated profit targets based on account size.
++Yes. The Live Team continues to monitor your account and once consistency and discipline are demonstrated again, you may be moved back to Live through the standard review process. When a Trader is called back up to Live, they will continue trading in their Live Funded Account with the same balance that they had when they were called down. Any seed capital still held in reserve by Topstep will be available to unlock as the Trader reaches the designated profit targets based on account size.
+ FAQs
+ Do I need 5 payouts to move to Live?
+```
+
+## 2026-12-07T17:43:45Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-12-04T22:08:07Z` → `2026-12-04T22:08:07Z`
+
+```diff
+--- before (2026-12-05T03:14:10Z)
++++ after (2026-12-07T17:43:45Z)
+@@ -28,7 +28,8 @@
+ Adjust the font size of the balances shown in your header.
+ Setup: Settings → Misc → Balances Font Size.
+-Concurrent Sessions Limit
+-Concurrent Sessions Limit
+-Live market data on one device Exchange regulations limit live market data to one device or browser at a time. If you sign in on a second device, your first device stays signed in, but its live market data pauses. You will see the message "Market data is live on another device.”
++Live Market Data on one Device
++Live market data on one device
++​
++Exchange regulations limit live market data to one device or browser at a time. If you sign in on a second device, your first device stays signed in, but its live market data pauses. You will see the message "Market data is live on another device.”
+ While market data is paused on a device:
+ Quotes, charts, and profit and loss show as paused.
+```
+
+## 2026-12-07T17:43:46Z — CHANGED: What is a Pro Account?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14645398-what-is-a-pro-account
+- Page updated: `2026-12-04T16:18:44Z` → `2026-12-04T16:18:44Z`
+
+```diff
+--- before (2026-12-04T21:45:11Z)
++++ after (2026-12-07T17:43:46Z)
+@@ -41,5 +41,5 @@
+ | $5,000
+ Call Up Process
+-Topstep's Risk team will reach out when you're ready to move to a Pro Account. Your XFAs will be closed as part of this process. This is expected and not an error.
++Topstep's Live Team will reach out when you're ready to move to a Pro Account. Your XFAs will be closed as part of this process. This is expected and not an error.
+ If Your Pro Account Is Closed
+ If your Pro Account breaches the Maximum Loss Limit and closes:
+```
+
+## 2026-12-07T17:43:48Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-11-25T21:07:26Z` → `2026-11-25T21:07:26Z`
+
+```diff
+--- before (2026-11-26T01:05:48Z)
++++ after (2026-12-07T17:43:48Z)
+@@ -403,5 +403,5 @@
+ Max Contracts
+ | Scale In Scale Up : 5 mini / 50 micros and reduces down to a minimum of 3 mini / 30 micros if tradable balance declines.
+-Call-up to Live is at the discretion of our Risk team.
++Call-up to Live is at the discretion of our Live Team.
+ $1.5K Challenge - Powered Up Parameters
+ Make $1.5K. Do it again. Keep $1.5K. Now with more power. 💪
+@@ -791,5 +791,5 @@
+ Scale In Scale Up
+ | Same as the standard $100K Trading Combine. Learn more
+-Call-up to Live is at the discretion of our Risk team.
++Call-up to Live is at the discretion of our Live Team.
+ $150K Static Drawdown Trading Combine
+ Drop #013. $150,000 in buying power. A static Maximum Loss Limit that never moves. Hit the $12,000 Profit Target. Stay above the floor. Pay once.
+@@ -851,5 +851,5 @@
+ Scale In Scale Up
+ | Same as the standard $150K Trading Combine. Learn more
+-Call-up to Live is at the discretion of our Risk team.
++Call-up to Live is at the discretion of our Live Team.
+ 👉 For all Labs offerings, be sure to check the Risk Adjustments article to see how high-risk products and CPI restrictions may affect your account.
+ Frequently Asked Questions
+@@ -993,5 +993,5 @@
+ Both paths have an $8,000 Payout cap and a $2,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
+ ​ Is there a limit on how many Payouts I can take?
+-No hard cap on the number of Payouts. Our Risk team decides on Live call-ups at its discretion.
++No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
+ ​ Does the $50K Static Trading Combine lead to a Live Funded Account® (LFA)?
+ Yes. Like other Trading Combines, it can lead to a Live Funded Account. Sizing mirrors the standard $50K Trading Combine, and our team makes the call-up decision. If you're called up:
+@@ -1112,5 +1112,5 @@
+ ​
+ ​ Can I Reset my account?
+-Yes. Each Launchpad Challenge is eligible for 1 Reset at $10, the same price as the Challenge. The Reset applies to the Challenge Round only. There are no Resets in the Payout Round.
++Yes. Each Launchpad Challenge is eligible for 2 free Resets. The Reset applies to the Challenge Round only. There are no Resets in the Payout Round.
+ ​
+ ​ Who is eligible to purchase this?
+@@ -1187,5 +1187,5 @@
+ Both paths have a $10,000 Payout cap and a $4,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
+ Is there a limit on how many Payouts I can take?
+-No hard cap on the number of Payouts. Our Risk team decides on Live call-ups at its discretion.
++No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
+ Does the $100K Static Trading Combine lead to a Live Funded Account® (LFA)?
+ Yes. Like other Trading Combines, it can lead to a Live Funded Account. Sizing mirrors the standard $100K Trading Combine, and our team makes the call-up decision. If you're called up:
+@@ -1224,5 +1224,5 @@
+ Both paths have a $12,000 Payout cap and a $6,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
+ Is there a limit on how many Payouts I can take?
+-No hard cap on the number of Payouts. Our Risk team decides on Live call-ups at its discretion.
++No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
+ Does the $150K Static Trading Combine lead to a Live Funded Account® (LFA)?
+ Yes. Like other Trading Combines, it can lead to a Live Funded Account. Sizing mirrors the standard $150K Trading Combine, and our team makes the call-up decision. If you're called up:
+```
+
+## 2026-12-07T17:43:56Z — CHANGED: Topstep Program Overview
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284099-topstep-program-overview
+- Page updated: `2026-09-10T14:13:47Z` → `2026-09-10T14:13:47Z`
+
+```diff
+--- before (2026-11-23T15:15:24Z)
++++ after (2026-12-07T17:43:56Z)
+@@ -23,5 +23,5 @@
+ Do not let your Account Balance hit or exceed the Maximum Loss Limit
+ Live Funded Account®
+-Topstep’s prop firm capital. Called up by the Risk Team after consistent XFA performance.
++Topstep’s prop firm capital. Called up by the Live Team after consistent XFA performance.
+ Objectives:
+ 5 Winning Days of $150 or more
+```
+
+## 2026-12-07T17:44:21Z — CHANGED: Express Funded Account™ Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284215-express-funded-account-parameters
+- Page updated: `2026-11-03T23:01:38Z` → `2026-11-03T23:01:38Z`
+
+```diff
+--- before (2026-11-23T15:16:04Z)
++++ after (2026-12-07T17:44:21Z)
+@@ -86,5 +86,5 @@
+ Topstep pays you real money based on your simulated trading results. See the Payout Policy for how to qualify and request.
+ Can I get called up to a Live Funded Account?
+-That's the goal — the call-up. The Risk Team is watching your tape. Keep trading consistently and let your performance make the case. Learn more here .
++That's the goal — the call-up. The Live Team is watching your tape. Keep trading consistently and let your performance make the case. Learn more here .
+ Can I use automated strategies?
+ Yes, with conditions. Topstep won't help set them up or cover malfunctions. Review Prohibited Conduct and Prohibited Trading Strategies first.
+```
+
+## 2026-12-07T17:44:28Z — CHANGED: Funded Trader Tax Questions
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284238-funded-trader-tax-questions
+- Page updated: `2026-05-29T20:29:54Z` → `2026-05-29T20:29:54Z`
+
+```diff
+--- before (2026-11-23T15:16:15Z)
++++ after (2026-12-07T17:44:28Z)
+@@ -45,5 +45,4 @@
+ Deduct the $30 processing fee as a business expense on Schedule C.
+ Net taxable income = $470.
+-Note: Wise Payouts have no processing fee — gross and net amounts are the same.
+ Common Questions
+ Was I overreported to the IRS?
+@@ -51,6 +50,4 @@
+ Can you issue a corrected 1099-NEC for the net amount?
+ No. The $30 is a processing fee, not a reduction of income. The 1099-NEC must reflect the gross amount
+-Why doesn't Wise have this issue?
+-Wise Payouts have no processing fee — gross and net amounts are the same.
+ International Traders
+ Topstep cannot offer guidance on foreign tax reporting. Report your earnings per your country's local tax laws. Consult a tax or legal professional for country-specific questions.
+```
+
