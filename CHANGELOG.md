@@ -1593,3 +1593,23 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Topstep cannot offer guidance on foreign tax reporting. Report your earnings per your country's local tax laws. Consult a tax or legal professional for country-specific questions.
 ```
 
+## 2026-12-07T23:07:03Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-12-04T22:08:07Z` → `2026-12-07T17:52:02Z`
+
+```diff
+--- before (2026-12-07T17:43:45Z)
++++ after (2026-12-07T23:07:03Z)
+@@ -209,5 +209,7 @@
+ Important:
+ Cannot connect to external platforms like TradingView; custom indicators are not available due to TradingView's commercial licensing terms.
+-Available timeframes: 1m, 2m, 3m, 5m, 15m, 30m, 1h, 4h, 1D, 1W, 1M (no 10m)
++Available timeframes:
++Choose from any of our preset timeframes: 1m, 2m, 3m, 5m, 15m, 30m, 1h, 4h, 1D, 1W, 1M
++Or, set a custom timeframe by selecting Add custom interval at the top of the timeframe selection menu. This allows you to select a custom timeframe, like a 10m chart.
+ Charts load up to 1 year back.
+ Countdown to Bar Close
+```
+
