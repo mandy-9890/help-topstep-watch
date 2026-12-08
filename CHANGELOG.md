@@ -1613,3 +1613,28 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Countdown to Bar Close
 ```
 
+## 2026-12-08T20:40:26Z — CHANGED: Topstep Holiday Trading Hours
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13350348-topstep-holiday-trading-hours
+- Page updated: `2026-11-23T23:14:05Z` → `2026-11-23T23:14:05Z`
+
+```diff
+--- before (2026-11-24T03:07:05Z)
++++ after (2026-12-08T20:40:26Z)
+@@ -53,5 +53,5 @@
+ | 17:00 CT Thu Nov 26
+ Day After Thanksgiving
+-| Fri Nov 27, 2026
++| Fri a 27, 2026
+ | SIM: 12:00 CT
+ Live: 11:25 CT
+@@ -60,5 +60,5 @@
+ | Thu Dec 24, 2026
+ | 12:00 CT
+-| —
++| 17:00 CT Sun Dec 27
+ Christmas Day
+ | Fri Dec 25, 2026
+```
+
