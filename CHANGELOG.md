@@ -1638,3 +1638,59 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  | Fri Dec 25, 2026
 ```
 
+## 2026-12-09T19:13:23Z — CHANGED: What is a Pro Account?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14645398-what-is-a-pro-account
+- Page updated: `2026-12-07T17:10:04Z` → `2026-12-07T17:10:04Z`
+
+```diff
+--- before (2026-12-07T17:43:46Z)
++++ after (2026-12-09T19:13:23Z)
+@@ -27,5 +27,5 @@
+ $150K
+ | $3,000
+-6. No Balance Expansion
++6. Contract Limits - No Balance Expansion
+ Pro Accounts do not have the Balance Expansion feature available in the Live Funded Account. Balance adjusts only through P&L and Payouts. Pro Accounts are subject to the contract size Scaling Plan .
+ Payouts
+```
+
+## 2026-12-09T19:14:03Z — CHANGED: Express Funded Account™ Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284215-express-funded-account-parameters
+- Page updated: `2026-12-07T16:52:17Z` → `2026-12-07T16:52:17Z`
+
+```diff
+--- before (2026-12-07T17:44:21Z)
++++ after (2026-12-09T19:14:03Z)
+@@ -1,4 +1,4 @@
+ The Basics
+-You passed the Trading Combine®. Now it's time to trade for real Payouts. The Express Funded Account® (XFA) is the simulated funded-level account you earn after passing your Trading Combine . Your balance starts at $0 and grows from your trading profits.You can hold up to 5 active XFAs at a time. At activation, you choose your Payout path: Standard or Consistency.
++You passed the Trading Combine® . Now it's time to trade for real Payouts . The Express Funded Account® (XFA) is the simulated funded-level account you earn after passing your Trading Combine . Your balance starts at $0 and grows from your trading profits.You can hold up to 5 active XFAs at a time. At activation , you choose your Payout path: Standard or Consistency.
+ 🤜 The XFA is the proving ground. Put in the reps, prove your strategy is consistent, and earn your call-up to the big leagues. Trade with discipline, hit your Payouts, and build the track record that gets you to Live .
+ 📺 Check out this quick video to learn about the Express Funded Account:
+```
+
+## 2026-12-09T19:14:06Z — CHANGED: What is the Scaling Plan?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284223-what-is-the-scaling-plan
+- Page updated: `2026-07-16T14:03:03Z` → `2026-07-16T14:03:03Z`
+
+```diff
+--- before (2026-11-23T15:16:07Z)
++++ after (2026-12-09T19:14:06Z)
+@@ -1,7 +1,7 @@
+ Overview
+-The Scaling Plan is an Express Funded Account® (XFA) objective. It sets your Maximum Position Size — the max contracts you can hold at one time — based on your current account balance.
++The Scaling Plan is a feature of the Express Funded Account® (XFA) and Pro Account . It sets your Maximum Position Size — the max contracts you can hold at one time — based on your current account balance.
+ ☝️ The Scaling Plan does not apply to the Live Funded Account®. It’s been replaced in the Live Funded Account by Dynamic Live Risk Expansion .
+ How It Works
+-Your XFA starts at a $0 balance
++Your XFA (or Pro Account) starts at a $0 balance
+ As your balance grows, so does your buying power — shown below
+ You're never required to trade your maximum contracts
+```
+
