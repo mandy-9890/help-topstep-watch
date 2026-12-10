@@ -1694,3 +1694,21 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  You're never required to trade your maximum contracts
 ```
 
+## 2026-12-10T08:27:00Z — CHANGED: Topstep Challenges
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/18466040-topstep-challenges
+- Page updated: `2026-11-30T16:02:03Z` → `2026-12-09T20:18:42Z`
+
+```diff
+--- before (2026-11-30T16:27:26Z)
++++ after (2026-12-10T08:27:00Z)
+@@ -85,5 +85,5 @@
+ All Traders, new and existing, can purchase most of our Challenges. However, only Traders who have never purchased with Topstep can purchase the Starter Challenge.
+ Can I buy more than 1 Challenge?
+-For all challenges except the Starter Challenge, yes. While the Starter Challenge can only be purchased once, you can buy up to 5 of each other type of Challenge per month.
++For all challenges except the Starter Challenge, yes. While the Starter Challenge can only be purchased once, you can buy up to 20 of each other type of Challenge per month.
+ How many Challenges can be in the Payout Round at once?
+ Up to 5. That's separate from the 5 Express Funded Account® (XFA) limit. There's no limit on Challenges in the Challenge Round.
+```
+
