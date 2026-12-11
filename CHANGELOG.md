@@ -2024,3 +2024,39 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
 +The Trading Combine expires and closes 90 days after purchase. The XFA has no set expiration date.
 ```
 
+## 2026-12-11T17:23:28Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-12-10T18:25:32Z` → `2026-12-10T18:25:32Z`
+
+```diff
+--- before (2026-12-11T01:47:34Z)
++++ after (2026-12-11T17:23:28Z)
+@@ -158,5 +158,5 @@
+ | Value
+ Path
+-| Standard
++| Standard (5 winning days of $1,000+)
+ Payout Cap
+ | $25,000
+```
+
+## 2026-12-11T17:23:37Z — CHANGED: Topstep Program Overview
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284099-topstep-program-overview
+- Page updated: `2026-12-07T16:51:49Z` → `2026-12-07T16:51:49Z`
+
+```diff
+--- before (2026-12-07T17:43:56Z)
++++ after (2026-12-11T17:23:37Z)
+@@ -28,5 +28,5 @@
+ Do not hit or exceed the Daily Loss Limit (DLL) — breaching it deactivates your account for that trading day
+ Rule:
+-Do not let your Account Balance reach or go below $0
++Do not let your Account Balance reach or go below $1,000
+ Key Links
+ Trading Combine® Parameters
+```
+
