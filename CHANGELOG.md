@@ -1712,3 +1712,315 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Up to 5. That's separate from the 5 Express Funded Account® (XFA) limit. There's no limit on Challenges in the Challenge Round.
 ```
 
+## 2026-12-11T01:47:26Z — CHANGED: Risk Adjustments: High Risk/High Volatility
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13613539-risk-adjustments-high-risk-high-volatility
+- Page updated: `2026-12-07T17:14:53Z` → `2026-12-10T14:53:46Z`
+
+```diff
+--- before (2026-12-07T17:43:39Z)
++++ after (2026-12-11T01:47:26Z)
+@@ -63,4 +63,5 @@
+ ​
+ The $100K & $150K Static Trading Combines have the same limitations as standard $100K and $150K Trading Combines listed in the table above.
++In the Best Trading Combine ($5K / $10K / $20K / $25K / $50K), MCL and MGC are limited to 12/18/25/25/30 lots. CL, GC, HO, QM, and RB are limited to 1/1/2/2/3 lots. MHG and SIL are limited to 1/1/2/2/2 lots. MBT and MET are limited to 2/3/4/4/5 lots. HG, PL, and SI are 0. During Tier 1 News Events, GC is 0, and MES, MNQ, MYM, M2K, and MGC are limited to 1/1/2/2/3 lots. These limits apply to both the Trading Combine and the Express Funded Account.
+ ⚠️ Please note: For Express Funded Accounts, position limits for restricted products have a ceiling of the contracts listed above (CL = 3/6/9, for example).
+ ​
+@@ -254,4 +255,29 @@
+ | Blocked
+ | Capped at 15 micros
++$5K Best Trading Combine
++| $20,000
++| 1
++| Blocked
++| Capped at 1 micro
++$10K Best Trading Combine
++| $30,000
++| 1
++| Blocked
++| Capped at 1 micro
++$20K Best Trading Combine
++| $40,000
++| 2
++| Blocked
++| Capped at 2 micros
++$25K Best Trading Combine
++| $40,000
++| 2
++| Blocked
++| Capped at 2 micros
++$50K Best Trading Combine
++| $50,000
++| 3
++| Blocked
++| Capped at 3 micros
+ Express Funded Accounts
+ Express Funded Accounts (XFAs) have margin that scales with balance. This is called the Scaling Plan . See details on your Maximum Position Size when accounting for both Tier 1 News Event restrictions, and the Scaling Plan.
+@@ -321,4 +347,29 @@
+ | 0/9
+ | 0/7
++$5K Best XFA
++| Any balance
++| $20,000
++| 0/1
++| 0/1
++$10K Best XFA
++| Any balance
++| $30,000
++| 0/1
++| 0/1
++$20K Best XFA
++| Any balance
++| $40,000
++| 0/2
++| 0/2
++$25K Best XFA
++| Any balance
++| $40,000
++| 0/2
++| 0/2
++$50K Best XFA
++| Any balance
++| $50,000
++| 0/3
++| 0/2
+ Have Questions?
+ Our Trader Support Team is here to help. If you have questions about current position limits or how these adjustments affect your trading, please contact support .
+```
+
+## 2026-12-11T01:47:29Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-07T16:51:09Z` → `2026-12-10T13:44:32Z`
+
+```diff
+--- before (2026-12-07T17:43:43Z)
++++ after (2026-12-11T01:47:29Z)
+@@ -14,5 +14,5 @@
+ No, the funds you have earned during your XFA trading are used to determine your Live starting balance up to the size of your Live account.
+ What balance will I start with in Live?
+-Your starting balance is 20% of your cumulative XFA balance, capped at your Account Size. If 20% of the capped amount is less than $10,000, Topstep will add in additional funds to get you to the $10,000 minimum.. The remaining 80% is held in Reserve and can be unlocked in as few as 4 weeks through consistent trading in our Scale in, Scale up program.
++Your starting balance is 20% of your cumulative XFA balance, capped at your Account Size. If 20% of the capped amount is less than $10,000, Topstep will add in additional funds to get you to the $10,000 minimum. The remaining 80% is held in Reserve and can be unlocked in as few as 4 weeks through consistent trading in our Scale in, Scale up program.
+ See Live Funded Account Parameters for the full breakdown of how your Account Size cap, cumulative balance, and Reserve split are calculated, including worked examples.
+ 📉 The Call Down — The Shoulder Tap
+```
+
+## 2026-12-11T01:47:34Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-12-07T16:53:41Z` → `2026-12-10T18:25:32Z`
+
+```diff
+--- before (2026-12-07T17:43:48Z)
++++ after (2026-12-11T01:47:34Z)
+@@ -63,7 +63,12 @@
+ | $150K Static Drawdown Trading Combine
+ | November 2026
+-👉 New! The $25K, $50K, $100K, and $150K Static Trading Combines, and $250K Freedom Trading Combine, are all now available for purchase any time. You can purchase up to 5 of each account per month! Head to your Dashboard and visit the Topstep Labs page to get started. 🧪
+-​
++#014
++| Best Trading Combine®
++| December 2026
++New! The $25K, $50K, $100K, and $150K Static Trading Combines, and $250K Freedom Trading Combine, are all now available for purchase any time. You can purchase up to 5 of each account per month! Head to your Dashboard and visit the Topstep Labs page to get started. 🧪
++Some things to remember
+ ​ 👉 While Topstep Labs offers separate products with unique trading parameters, Express Funded Accounts earned through Labs remain subject to Topstep's overall funded account limits. Traders may have a maximum of five active Express Funded Accounts across standard and Labs offerings. Purchasing or passing a Labs Trading Combine does not guarantee immediate XFA activation eligibility.
++​ 👉 All Payouts, whether earned through Labs accounts or not, are subject to the 90/10 Profit Split. Learn more here: Payout Policy
++👉 It may take up to 30 minutes for your Trading Combine status to reflect as passed in your dashboard.
+ $25K Static Trading Combine Parameters
+ The first program under Topstep Labs. A one-time-fee evaluation with $25,000 in buying power and a static Maximum Loss Limit — your drawdown floor never moves, so your effective room grows as your account does.
+@@ -852,4 +857,88 @@
+ | Same as the standard $150K Trading Combine. Learn more
+ Call-up to Live is at the discretion of our Live Team.
++Best Trading Combine Parameters
++Drop #014 features five account sizes. A static Maximum Loss Limit that never moves, even after requesting a Payout. No Daily Loss Limit, no Consistency Target, no minimum trading days. Request Payouts starting at $125 once funded.
++Phase 1: Trading Combine
++By Size
++Account Size
++| Price
++| Profit Target
++| Max Loss Limit (static, non-trailing 🔥)
++| Max Contracts
++$5,000
++| $79
++| $600
++| $300
++| 2 mini / 20 micro
++$10,000
++| $159
++| $1,200
++| $600
++| 3 mini / 30 micro
++$20,000
++| $267
++| $2,000
++| $1,000
++| 4 mini / 40 micro
++$25,000
++| $399
++| $3,000
++| $1,500
++| 4 mini / 40 micro
++$50,000
++| $799
++| $6,000
++| $3,000
++| 5 mini / 50 micro
++All Sizes
++Parameter
++| Value
++Price Type
++| One-time. No subscription.
++Consistency Target
++| None
++Daily Loss Limit (DLL)
++| None
++Minimum Trading Days
++| None
++Resets
++| Not Available
++Lifespan
++| 90 days
++Inactivity
++| 30 days
++Purchase Limit
++| 3 per size per Trader, lifetime.
++Funded Activation Fee
++| Free
++Phase 2: Express Funded Account (XFA)
++Parameter
++| Value
++Path
++| 1 path. Request a Payout any time profit is $125 or more.
++Payout Cap
++| $50,000 lifetime per account. The account closes at the cap.
++Max Loss Limit
++| Same as the Trading Combine (static, non-trailing 🔥). Never sets to $0, even after a Payout.
++Daily Loss Limit
++| None
++Max Contracts
++| Same as the Trading Combine
++Scaling Plan
++| None
++Back2Funded
++| Not Available
++Starting Balance
++| $0
++Payout Frequency
++| No daily limit. No profit buffer. No winning days.
++Per-Payout Cap
++| None
++Profit Split
++| 80/20 on every Payout, including the first $10,000
++Consistency
++| None
++Expiration
++| No set expiration. 30-day inactivity still applies.
+ 👉 For all Labs offerings, be sure to check the Risk Adjustments article to see how high-risk products and CPI restrictions may affect your account.
+ Frequently Asked Questions
+@@ -870,9 +959,11 @@
+ Will the $25k Static Trading Combine Rebill each month?
+ No. The $25k Static Trading Combine has a one-time fee — no Rebill, no subscription. Please note, this Trading Combine expires 90 days after purchase. If you haven't passed by then, it will close automatically.
++What is the profit split on the $25K Static Express Funded Account® (XFA)?
++The standard 90/10 profit split applies to Express Funded Accounts. See our Topstep Payout Policy for more information.
+ $250K Freedom Funded Trading Combine
+ How much does it cost?
+ $499 one-time fee. There is no subscription — you pay once. The Responsible Trading Advantage discount does not apply even though a DLL is automatic.
+ What is the Payout cap on the funded account?
+-$25,000 per Payout - our biggest Payout cap yet!
++$25,000 per Payout - our biggest Payout cap yet! The standard 90/10 profit split applies to Express Funded Accounts. See our Topstep Payout Policy for more information.
+ Is this a subscription?
+ No. This is a one-time purchase. There are no rebills, and no Resets.
+@@ -991,5 +1082,5 @@
+ Standard: No consistency requirement
+ Consistency: 40% Consistency Target
+-Both paths have an $8,000 Payout cap and a $2,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
++Both paths have an $8,000 Payout cap and a $2,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0. The standard 90/10 profit split applies to Express Funded Accounts. See our Topstep Payout Policy for more information.
+ ​ Is there a limit on how many Payouts I can take?
+ No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
+@@ -1185,5 +1276,5 @@
+ Standard: No consistency requirement
+ Consistency: 40% Consistency Target
+-Both paths have a $10,000 Payout cap and a $4,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
++Both paths have a $10,000 Payout cap and a $4,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0. The standard 90/10 profit split applies to Express Funded Accounts. See our Topstep Payout Policy for more information.
+ Is there a limit on how many Payouts I can take?
+ No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
+@@ -1222,5 +1313,5 @@
+ Standard: No consistency requirement
+ Consistency: 40% Consistency Target
+-Both paths have a $12,000 Payout cap and a $6,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
++Both paths have a $12,000 Payout cap and a $6,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0. The standard 90/10 profit split applies to Express Funded Accounts. See our Topstep Payout Policy for more information.
+ Is there a limit on how many Payouts I can take?
+ No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
+@@ -1242,2 +1333,67 @@
+ Is there an expiration date?
+ The account will expire and close after 90 days.
++Best Trading Combine
++What does "static Maximum Loss Limit" mean on the Best Trading Combine?
++The Maximum Loss Limit is a fixed floor. It never moves, not even after a Payout! This is different from our our static Maximum Loss Limit has worked in the past. On a $50K Best Trading Combine, you start at $50,000 with a $3,000 Maximum Loss Limit, so the floor stays at $47,000 no matter how high your balance goes.
++Are there restricted products for the Best Trading Combine?
++Yes. These products have a lower max than your account's Max Contracts. Find your account size to see the most lots you can hold at one time.
++Product
++| $5K
++| $10K
++| $20K
++| $25K
++| $50K
++MCL (Micro Crude Oil), MGC (Micro Gold)
++| 12
++| 18
++| 25
++| 25
++| 30
++CL (Crude Oil), GC (Gold), HO (Heating Oil), QM (E-mini Crude Oil), RB (RBOB Gasoline)
++| 1
++| 1
++| 2
++| 2
++| 3
++SIL (Micro Silver), MHG (Micro Copper)
++| 1
++| 1
++| 2
++| 2
++| 2
++MBT (Micro Bitcoin), MET (Micro Ether)
++| 2
++| 3
++| 4
++| 4
++| 5
++PL, HG, and SI cannot be traded. Learn more here .
++Can I purchase this in addition to my existing Trading Combine or funded account?
++Yes. You can buy up to 3 of each Best Trading Combine size, no matter how many other Trading Combines you have. This is a lifetime limit. Standard limits still apply: you can hold up to 5 active Express Funded Accounts at one time.
++Example: You have 3 active XFAs. You can activate 2 Best Trading Combine XFAs. Any other passed accounts remain pending until one of your XFAs closes.
++Who is eligible to purchase this?
++All Traders — new and existing, including those in a Live Funded Account or the Responsible Trading Program — can purchase the Best Trading Combine and activate the Express Funded Account upon passing.
++What happens after I pass the Best Trading Combine?
++You move to an Express Funded Account® (XFA) with a free activation fee. Your XFA starts at $0 with the same static Maximum Loss Limit and Max Contracts as your Trading Combine. The Maximum Loss Limit sits below $0 by the corresponding amount. For example, on a $5K account, it sits $300 below $0.
++​
++​ Please note: It may take up to 30 minutes for your Trading Combine status to reflect as passed in your dashboard.
++Why does my Best Trading Combine XFA start at $0?
++The $0 starting balance means any profit above $0 is available for a Payout. There is no buffer to build before you can request a Payout! However, the minimum Payout amount you can request is $125.
++How do Payouts work on the Best Trading Combine?
++Payouts start once you pass the Trading Combine and activate your Express Funded Account (XFA). You cannot request a Payout from the Trading Combine.
++In your XFA, request a Payout any time your profit is $125 or more. There is no daily limit, no per-Payout cap, and no profit buffer. An 80/20 split applies, so you keep 80% of every Payout.
++Example: your $10K XFA shows $400 in profit. You can request any amount from $125 to $400.
++Is there a limit on how many Payouts I can take?
++No limit on the number of Payouts. Total Payouts on each account are capped at $50,000. The account closes once it reaches the cap. Your other accounts are not affected.
++Why is the profit split 80/20?
++The Best Trading Combine uses an 80/20 split on every Payout, including your first $10,000. Other Topstep products keep their own splits.
++Does the Best Trading Combine lead to a Live Funded Account® (LFA)?
++No. The Best Trading Combine has no Live call-up. Your XFA stays active until it reaches the $50,000 Payout cap, breaches the Maximum Loss Limit, or goes 30 days without a trade.
++Where do I find the Best Trading Combine?
++Visit the Topstep Labs page . Select Drop #014 and choose your account size before purchasing. Available while units last.
++What happens if I want a refund?
++Our standard Topstep Refund Policies apply. Refunded orders still count toward your purchase limit.
++What are the rules on inactivity?
++If there are no trades placed for 30 days, the account will close. This applies to both the Trading Combine and the XFA.
++Is there an expiration date?
++The Trading Combine expires and closes 90 days after purchase. The XFA has no set expiration date.
+```
+
