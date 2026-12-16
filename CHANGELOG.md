@@ -2078,3 +2078,72 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Up to 5. That's separate from the 5 Express Funded Account® (XFA) limit. There's no limit on Challenges in the Challenge Round.
 ```
 
+## 2026-12-16T07:34:47Z — CHANGED: Prohibited Conduct
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10296582-prohibited-conduct
+- Page updated: `2026-11-20T16:23:04Z` → `2026-12-15T20:33:46Z`
+
+```diff
+--- before (2026-11-23T15:14:33Z)
++++ after (2026-12-16T07:34:47Z)
+@@ -41,6 +41,6 @@
+ What to do:
+ Support can’t see why a hold was placed.
+-Wait 7 business days. The hold will be lifted, or we’ll reach out with next steps.
+-Still on hold after 7 business days? Contact Support .
++Contact Trader Support for next steps.
++Need help with a hold? Contact Support .
+ Who are the Topstep Internal Teams?
+ The Internal Teams protects the integrity of the program. If your conduct is called into question, they're who you'll hear from.
+@@ -56,4 +56,4 @@
+ No. A hold pauses Payout requests and purchases until it’s lifted.
+ How long does a hold last?
+-Wait 7 business days. The hold will be lifted, or we’ll reach out with next steps.
++Support can’t see how long a hold will last. Contact Trader Support for next steps.
+ View the full Prohibited Conduct section in the Terms of Use
+```
+
+## 2026-12-16T07:35:09Z — CHANGED: What is the Responsible Trading Program?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13620045-what-is-the-responsible-trading-program
+- Page updated: `2026-12-07T17:10:59Z` → `2026-12-15T19:01:20Z`
+
+```diff
+--- before (2026-12-07T17:43:40Z)
++++ after (2026-12-16T07:35:09Z)
+@@ -34,9 +34,11 @@
+ Responsible Trading Program FAQs
+ How is RTP different from the Focused Trader Program (FTP)?
+-Under the Focused Trader Program, Traders are limited to one Express Funded Account at a time. Under the Responsible Trading Program, Traders may trade up to five Express Funded Accounts while following a consistency requirement during payout periods. You can learn more about the Focused Trader Program here
++Under the Focused Trader Program, Traders are limited to one Express Funded Account at a time. Under the Responsible Trading Program, Traders may trade up to five Express Funded Accounts while following a consistency requirement during payout periods. You can learn more about the Focused Trader Program here .
+ Is the RTP replacing the FTP?
+ Not necessarily. Some traders may still benefit from being in the Focused Trader Program. However, a Trader may be moved from RTP to FTP if they continue to violate our Trader Pledge or carry out the other prohibited trading strategies outlined here .
+ Are there limitations to what I can purchase while in the Responsible Trading Program?
+-You can purchase any size and type of Trading Combine — there's no limit on how many you can hold. Each one will automatically have a Daily Loss Limit. For Express Funded Accounts, there's an additional restriction: once you pass a TC while in RTP, you'll be placed on the Consistency path rather than Standard.
++You can purchase any size and type of Trading Combine — there's no limit on how many you can hold at one time. However, standard purchase limits apply.
++​
++Each one will automatically have a Daily Loss Limit. For Express Funded Accounts, there's an additional restriction: once you pass a Trading Combine while in RTP, you'll be placed on the Consistency path rather than Standard.
+ Is RTP a punishment or restriction?
+ RTP is not a punishment. It is a support-focused program designed to help Traders improve consistency, develop the mindset to manage emotional tilt, and instill trading discipline, all while maintaining access to multiple Express Funded Accounts. In fact, compared to the prior Focused Trader Program, RTP allows more flexibility, not less.
+```
+
+## 2026-12-16T07:35:18Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-12-11T16:32:55Z` → `2026-12-15T18:49:59Z`
+
+```diff
+--- before (2026-12-11T17:23:28Z)
++++ after (2026-12-16T07:35:18Z)
+@@ -1374,4 +1374,6 @@
+ Who is eligible to purchase this?
+ All Traders — new and existing, including those in a Live Funded Account or the Responsible Trading Program — can purchase the Best Trading Combine and activate the Express Funded Account upon passing.
++Can I apply a discount or promo code to a Best Trading Combine® purchase?
++No. Best Trading Combine® purchases are not eligible for discounts, and promo codes cannot be applied to any account size.
+ What happens after I pass the Best Trading Combine?
+ You move to an Express Funded Account® (XFA) with a free activation fee. Your XFA starts at $0 with the same static Maximum Loss Limit and Max Contracts as your Trading Combine. The Maximum Loss Limit sits below $0 by the corresponding amount. For example, on a $5K account, it sits $300 below $0.
+```
+
