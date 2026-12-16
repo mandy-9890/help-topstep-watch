@@ -2147,3 +2147,395 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  You move to an Express Funded Account® (XFA) with a free activation fee. Your XFA starts at $0 with the same static Maximum Loss Limit and Max Contracts as your Trading Combine. The Maximum Loss Limit sits below $0 by the corresponding amount. For example, on a $5K account, it sits $300 below $0.
 ```
 
+## 2026-12-16T18:32:08Z — CHANGED: Purchase Limits
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10370307-reset-purchase-limits
+- Page updated: `2026-12-14T21:20:54Z` → `2026-12-14T21:20:54Z`
+
+```diff
+--- before (2026-11-23T15:14:37Z)
++++ after (2026-12-16T18:32:08Z)
+@@ -1,9 +1,32 @@
++☝️ Starting December 16, 2026 , you may purchase up to 20 new Trading Combines with Daily Loss Limits each month (see Responsible Trading Advantage ). You may purchase up to 5 new Trading Combines without Daily Loss Limits each month. Learn more here .
+ Purchase Limits
+-No limit on Trading Combine purchases
++20 Trading Combines with Daily Loss Limits per calendar month
++5 Trading Combines without Daily Loss Limits per calendar moth
+ 2 Resets per account per calendar day
++20 Challenges, of each type, per calendar month
++👉 The $25K, $50K, $100K, and $150K Static Trading Combines, and $250K Freedom Trading Combine, all originally released as limited Topstep Labs offerings are now available all the time. Each of these accounts has a limit of 5 of each type, each month.
++👉 Limited release Labs offerings also have their own limits set per release. Details can be found here .
+ Why Does Topstep Have Purchase Limits?
+ The Trading Combine® is where you build and test your strategy. Limits exist to protect you from account churning — the kind of behavior that creates unhealthy habits and doesn't translate into Live market success.
+ If you hit the limit, that's a signal. Step back. Reflect on what went well, what didn't, and what adjustments your trading plan needs. Slowing down is good for development.
+-Reset limits reinforce Responsible Trading by helping you recognize when to step away, build stronger risk management habits, and focus on long-term consistency over short-term emotional decisions.
+-How Limits Are Communicated
++Purchase limits reinforce Responsible Trading by helping you recognize when to step away, build stronger risk management habits, and focus on long-term consistency over short-term emotional decisions.
++FAQs
++Why is Topstep limiting how many Trading Combines I can buy?
++The limits are there to support healthy trading habits. Buying account after account in a short window usually means a Trader is reacting to losses rather than following a plan. A monthly limit builds in time to reflect and adjust.
++​
++Does this limit how many accounts I can trade at the same time?
++No. The limit applies only to new purchases each month. There's no cap on how many Trading Combines a Trader can have active and trade at once.
++​
++Does this change the Challenge limit?
++No. Challenges remain at 20 per month.
++​
++Why do Daily Loss Limit (DLL) accounts have a higher limit?
++DLL accounts include a Daily Loss Limit, which adds a daily guardrail on risk. Because that structure already supports disciplined trading, those accounts carry a higher limit of 20 per month.
++​
++What should I do if I hit my Maximum Loss Limit ?
++Use it as a chance to step back. Review recent trades, look at what is and isn't working, and adjust the plan. Traders can keep trading any active accounts in the meantime.
++​
++​ Why am I being blocked after purchase 5 Challenges instead of 20?
++Traders in certain regions have additional restrictions, and are capped at 5 Challenges per type, per month. You can learn more here .
++How are Reset purchase limits communicated?
+ When purchasing a Reset, the dashboard shows how many Resets you have remaining for the day. If you attempt to exceed a limit, a warning will appear showing when you can make new purchases again.
+```
+
+## 2026-12-16T18:32:14Z — CHANGED: Live Funded Account Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10657969-live-funded-account-parameters
+- Page updated: `2026-12-07T16:51:27Z` → `2026-12-07T16:51:27Z`
+
+```diff
+--- before (2026-12-07T17:43:29Z)
++++ after (2026-12-16T18:32:14Z)
+@@ -19,5 +19,5 @@
+ | Profit Target to Unlock Reserve Increment
+ $25K
+-| $2,000
++| $1,500
+ $50K
+ | $3,000
+@@ -38,4 +38,5 @@
+ Daily Loss Limit and Maximum Position Size
+ Maximum Position Size: The maximum number of contracts you can hold open at one time, per account. Your Maximum Position Size is affected by your performance in the Live Funded Account. Learn more here: Dynamic Live Risk Expansion
++Please note: The micro to mini ratio functionality built into the Trading Combine and Express Funded Account is not available for the Live Funded Account.
+ Live Funded Accounts start with a Daily Loss Limit (DLL) based on account size:
+ LFA Size
+@@ -51,17 +52,54 @@
+ $250K
+ | $5,000
+-Regardless of account size, if your tradable balance drops to lower thresholds, the DLL and Maximum Position Size automatically adjust:
+-Tradable Balance
++If your tradable balance drops to lower thresholds, the DLL and Maximum Position Size automatically adjust:
++Account Size
++| Tradable Balance
+ | DLL
+ | Max Position Size
++$25K
++| $10,000 or below
++$5,000 or below
++| $2,000
++$1,000
++| 5
++3
++$50K
++| $10,000 or below
++$5,000 or below
++| $2,000
++$1,000
++| 5
++3
++$100K
++| $10,000 or below
++$5,000 or below
++| $2,000
++$1,000
++| 5
++3
++$150K
++| $15,000 or below
+ $10,000 or below
+-| $2,000
+-| 5
+ $5,000 or below
+-| $1,000
+-| 3
++| $3,000
++$2,000
++$1,000
++| 10
++5
++3
++$250K
++| $15,000 or below
++$10,000 or below
++$5,000 or below
++| $3,000
++$2,000
++$1,000
++| 10
++5
++3
+ ☝️ When limits change:
+ Decreases: Any day of the week, usually by end of day (EOD).
+ Increases: Fridays only. If your balance rose above a threshold that week, your DLL and Maximum Position Size are raised back up.
++Tier 1 News Events: If your balance is $3,000 or less, your limit will be capped at 1 mini/1 micro during news events. Please see affected timeframes here .
+ Example: Your balance drops below a threshold on Tuesday. Your limits are lowered that day. Your balance recovers on Wednesday. Your limits stay lower until Friday.
+ Shoulder Tap Express Funded Account
+```
+
+## 2026-12-16T18:32:20Z — CHANGED: How Identity Verification Works
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/12578731-how-identity-verification-works
+- Page updated: `2026-11-17T22:15:17Z` → `2026-11-17T22:15:17Z`
+
+```diff
+--- before (2026-11-23T15:14:57Z)
++++ after (2026-12-16T18:32:20Z)
+@@ -1,6 +1,5 @@
+-Topstep works with third party verification software to verify all Topstep Traders. It's required before your second purchase and takes only minutes to complete. Your information is stored on an encrypted server with Topstep's verification partner.
+-Additionally, identity verification is also required for requesting Payouts, ensuring compliance with Topstep’s policies.
++Topstep works with third party verification software to verify all Topstep Traders. It's required before your first or second purchase, depending on location, and takes only minutes to complete. Your information is stored on an encrypted server with Topstep's verification partner. Additionally, identity verification is also required for requesting Payouts, ensuring compliance with Topstep’s policies.
+ When Is Identity Verification Required?
+-After your first purchase, you'll receive an email when it's time to verify. You'll also see a banner on your Topstep Dashboard. You can still log in and trade during this time, but no additional purchases — new accounts, Resets, etc. — will be processed until verification is complete.
++Depending on your location, you may be asked to verify your identity before your first or second purchase. At that time, you'll receive an email when it's time to verify. You'll also see a banner on your Topstep Dashboard. You can still log in and trade during this time, but no additional purchases — new accounts, Resets, etc. — will be processed until verification is complete.
+ What You Need
+ A valid, unexpired original physical government-issued ID: Passport, Driver's License, or National ID card
+@@ -23,4 +22,7 @@
+ Avoid using VPNs or VPS — location discrepancies can cause verification issues
+ Ensure your device's time zone and location settings are accurate
++Do not forward the link to another person or one of your other email addresses once you have received it. This will cause the link to expire.
++Complete the review in one session. Letting the session expire will result in an incomplete verification process and cause delays.
++If prompted, you must complete the phone code verification step. There are no exceptions to this requirement.
+ FAQ
+ Why am I being asked to verify again?
+@@ -32,2 +34,5 @@
+ It says my account is locked. What do I do?
+ If, after attempting to complete the identity verification process, you see a banner that says your account is fully locked and to contact Trader Support, please reach out here
++​
++​ Why do I have to verify before my first purchase instead of my second purchase?
++We’ve seen an increase in high risk activity from accounts in specific regions, including coordinated abuse of our programs. Rather than restricting access for a long list of new countries, we’re tightening our verification requirements for Traders in specific regions. If you're located in a region we identified as high risk, you will be asked to verify your Identity before your first purchase, rather than after your first purchase. You can learn more here .
+```
+
+## 2026-12-16T18:32:31Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-12-07T17:52:02Z` → `2026-12-07T17:52:02Z`
+
+```diff
+--- before (2026-12-07T23:07:03Z)
++++ after (2026-12-16T18:32:31Z)
+@@ -42,13 +42,23 @@
+ TopstepX auto-updates every futures product to the current front month — no need to track rollover dates or volume yourself.
+ Contracts are automatically rolled over during the daily market close window (4:00 PM – 5:00 PM CST) based on an internal algorithm to determine the optimal time to roll active contracts prior to the next trading day based on volume, open interest, and expiration dates.
+-Custom Layouts
++Layouts
++Essential Layout
++A streamlined workspace built to give new Traders a cleaner, simpler view right out of the box.
++Brand new Traders get Essentials by default after launch on Dec. 9, 2026. Existing Traders keep the Default layout and can switch Essentials on anytime.
++Switch layouts anytime from the top-right layout dropdown → Select Layout → choose LAYOUT | Essentials or the full layout ( LAYOUT | Default , or LAYOUT | Advanced for traders who joined after Dec. 9, 2026).
++Opens to a 5-minute Nasdaq chart with a simplified top toolbar to reduce clutter.
++Includes TopstepTV in the bottom left, a Positions & Orders tab, and an Order Book with Position Brackets enabled.
++Uses a simplified order card with Buy , Flatten All , and Cancel All buttons, plus Close Position once you're in a trade.
++Automatically links your order card to the chart so you don't have to set up color linking manually.
++Need the full setup while in Essentials ? Open the Essentials dropdown and select Show all tools to bring back Hotkeys, Join , Reverse , Bid , and Ask buttons, manual color linking, and the full chart toolbar.
++👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
+ Custom Layouts
+ Drag any component's header to rearrange your workspace. A yellow guide arrow shows where it'll land.
+ Adjust your layout → "draft" appears next to the layout name.
+ Click Save Layout to keep changes, or Save as New Layout to create a new one.
+-Reset Layout restores the default setup.
++Reset Layout restores the selected layout's original setup (for example, resetting while in Essentials restores the default Essentials workspace).
++Built-in layouts: Switch between Essentials and the full layout ( Default , or Advanced for traders who joined after Dec. 9, 2026) anytime from the top-right layout dropdown → Select Layout .
+ Delete Layout removes a saved layout you don't need anymore.
+ Multiple windows: Pop out multiple windows by clicking the double-square icon in the top-right corner. Once a new window or tab opens, you can maximize individual components (Chart, DOM, Quotes, etc.) by clicking the square icon in the top-right corner of that section. There is no limit to the number of windows you can have open at once.
+-👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
+ Extended and Regular Trading Hours Toggle
+ Extended and Regular Trading Hours Toggle
+@@ -484,9 +494,17 @@
+ How to Flatten Your Trades
+ How to Flatten Your Trades
+-If you want to quickly exit all positions and cancel all working orders, use Flatten All.
+-This will close all positions and cancel all working orders on the selected account
+-It does not affect other accounts
+-Flatten Your Trades
+-Locate the Flatten All button (available on both the Order Ticket and DOM)
++There are two ways to Flatten All, depending on whether you want to exit one account or every account at once.
++Option 1: Flatten a Single Account
++Use this to close all positions and cancel all working orders on the account you've selected.
++This closes all positions and cancels all working orders on the selected account only
++Your other accounts are not affected
++Find the Flatten All button on the Order Ticket or the DOM
++Click Flatten All
++Click Confirm
++Option 2: Flatten All Accounts at Once
++Use this to exit pending and working orders across every account in a single step.
++This applies to all of your accounts at the same time
++Double-check before you use it
++Open the TopstepX Account drop-down
+ Click Flatten All
+ Click Confirm
+```
+
+## 2026-12-16T18:32:33Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-12-15T18:49:59Z` → `2026-12-15T18:49:59Z`
+
+```diff
+--- before (2026-12-16T07:35:18Z)
++++ after (2026-12-16T18:32:33Z)
+@@ -71,4 +71,5 @@
+ ​ 👉 All Payouts, whether earned through Labs accounts or not, are subject to the 90/10 Profit Split. Learn more here: Payout Policy
+ 👉 It may take up to 30 minutes for your Trading Combine status to reflect as passed in your dashboard.
++👉 Purchase Limits listed below cover limits applied at the time of the Labs release. Some Labs offerings (like certain Challenges ) have been moved to permanent offerings with new limits. You can check out the Purchase Limits page for more details.
+ $25K Static Trading Combine Parameters
+ The first program under Topstep Labs. A one-time-fee evaluation with $25,000 in buying power and a static Maximum Loss Limit — your drawdown floor never moves, so your effective room grows as your account does.
+```
+
+## 2026-12-16T18:32:47Z — CHANGED: Am I Eligible to Trade with Topstep?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep
+- Page updated: `2026-11-18T14:07:42Z` → `2026-11-18T14:07:42Z`
+
+```diff
+--- before (2026-11-23T15:15:32Z)
++++ after (2026-12-16T18:32:47Z)
+@@ -1,4 +1,4 @@
+ Overview
+-Eligibility is based on both citizenship and permanent residency . OFAC sanctions and partner restrictions apply. Some countries can access Express Funded Accounts® (XFA) but not Live Funded Accounts® (LFA).
++Eligibility is based on both citizenship and permanent residency . OFAC sanctions and partner restrictions apply. Some countries can access Express Funded Accounts® (XFA) but not Live Funded Accounts® (LFA). New Traders in some countries are limited to Challenges only.
+ Requirements
+ No US citizenship required
+@@ -15,13 +15,13 @@
+ | Liberia
+ | Papua New Guinea
+-Bolivia
++Bolivia*
+ | Ghana
+ | Macedonia
+-| Trinidad and Tobago
++| Trinidad and Tobago*
+ Bosnia and Herzegovina
+-| Hong Kong
++| Hong Kong*
+ | Monaco
+-| Vietnam
+-British Virgin Islands
++| Vietnam*
++British Virgin Islands*
+ | Iceland
+ | Mongolia
+@@ -30,5 +30,6 @@
+ | Montenegro
+ Central African Republic
+-| Nepal
++| Nepal*
++*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Restricted Region guidelines outlined below.
+ 👉 Select Traders from these countries may be considered for the Pro Account track rather than the Live Funded Account, based on performance. Learn more →
+ Countries Ineligible to Trade
+@@ -89,4 +90,55 @@
+ Cuba
+ ⚠️ This list can change at any time based on updates from brokerages and other circumstances.
++Restricted Regions
++Starting December 15, 2026 , new Traders in the countries below can purchase Challenges only.
++New Traders in these regions:
++Can purchase Challenges only
++Can buy up to 5 of each Challenge type per month
++Can't purchase Trading Combines or Resets
++Already active with Topstep? You're not affected.
++Why the change? We continue to see elevated fraud activity tied to accounts from these regions. These limits protect our community and the wider prop trading space, while still letting legitimate Traders learn to trade with Topstep. New Traders can still build their skills and work toward Payout eligibility through Challenges.
++A–B
++| C–I
++| J–P
++| R–Z
++Antarctica
++| Canary Islands
++| Japan
++| Rwanda
++Antigua and Barbuda
++| Cayman Islands
++| Liechtenstein
++| Saint Lucia
++Argentina
++| China
++| Malaysia
++| Saint Vincent and the Grenadines
++Bahrain
++| Colombia
++| Nepal*
++| Taiwan
++Bangladesh
++| Gabon
++| Niger
++| Togo
++Benin
++| Georgia
++| Northern Mariana Islands
++| Trinidad and Tobago*
++Bolivia*
++| Hong Kong*
++| Palestinian Territories
++| Uruguay
++Bonaire, Sint Eustatius and Saba
++| Indonesia
++| Paraguay
++| Vietnam*
++Brazil
++| Peru
++British Virgin Islands*
++| Philippines
++Brunei
++*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Restricted Region guidelines outlined below.
++⚠️ This list can change at any time based on updates from brokerages and other circumstances.
+ Eligibility FAQs
+ I'm Canadian — can I earn a Funded Account?
+@@ -97,5 +149,5 @@
+ Possibly. Submit a government-issued photo ID proving permanent residency in the eligible country, plus a bank statement from that country. Topstep's Trust team reviews it. Contact Trader Support →
+ What if I'm traveling through an ineligible country?
+-Don't trade while there. Trading from an ineligible country — even briefly — may trigger a review by the Trust team.
++Don't trade while there. Trading from an ineligible country — even briefly — may trigger a review by the Trust team. Similarly, if you initially sign up while traveling through a Restricted Region, you will be limited to Challenge purchases only.
+ Why are some countries XFA-only and not eligible for Live?
+ Brokerage restrictions prevent Live Funded Account access in certain countries. Those Traders can still earn payouts and build skills in the XFA and Pro Account.
+@@ -106,4 +158,6 @@
+ My country was previously eligible, but now it's ineligible. Am I still eligible to trade with Topstep?
+ A country may be deemed ineligible for several reasons, including, but not limited to, OFAC sanctions and restrictions with our partners. In these cases, traders are unable to trade with, get Funded by, or receive payouts from Topstep.
++I'm in an eligible country - why do I have to verify my identity before my first purchase instead of my second purchase?
++We’ve seen an increase in high risk activity from accounts in specific regions, including coordinated abuse of our programs. Rather than restricting access for a long list of new countries, we’re tightening our verification requirements for Traders in specific regions. If you're located in a region we identified as high risk, you will be asked to verify your Identity before your first purchase, rather than after your first purchase. You can learn more about Identity Verification here .
+ November 17, 2026 Update: Newly Ineligible Countries
+ What is changing, and who does it affect?
+```
+
+## 2026-12-16T18:32:52Z — CHANGED: Trading Combine Subscriptions
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284121-trading-combine-subscriptions
+- Page updated: `2026-11-11T15:14:22Z` → `2026-11-11T15:14:22Z`
+
+```diff
+--- before (2026-11-23T15:15:40Z)
++++ after (2026-12-16T18:32:52Z)
+@@ -42,2 +42,4 @@
+ ​
+ ​ Pro tip: Always confirm which account you're in before placing trades.
++Are there Trading Combine purchase limits?
++Yes. Starting December 16, 2026 , you may purchase up to 20 new Trading Combines with Daily Loss Limits each month (see Responsible Trading Advantage ). You may purchase up to 5 new Trading Combines without Daily Loss Limits each month. Learn more here .
+```
+
+## 2026-12-16T18:33:23Z — CHANGED: Topstep Program
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/collections/5836609-topstep-program
+- Page updated: `2026-06-17T14:16:18Z` → `2026-06-17T14:16:18Z`
+
+```diff
+--- before (2026-12-01T15:44:26Z)
++++ after (2026-12-16T18:33:23Z)
+@@ -31,5 +31,5 @@
+ What is a Reset?
+ Practice Account
+-Reset Purchase Limits
++Purchase Limits
+ Funded Accounts
+ Express Funded Account® 4 articles
+```
+
