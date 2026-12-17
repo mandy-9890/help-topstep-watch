@@ -2565,3 +2565,195 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
 +Last updated 4 months ago
 ```
 
+## 2026-12-17T22:37:30Z — CHANGED: Live Funded Account Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10657969-live-funded-account-parameters
+- Page updated: `2026-12-16T16:15:00Z` → `2026-12-16T16:15:00Z`
+
+```diff
+--- before (2026-12-16T18:32:14Z)
++++ after (2026-12-17T22:37:30Z)
+@@ -107,5 +107,7 @@
+ Live Funded Account FAQs
+ Can I decline the invitation to move to Live and stay in my XFA?
+-No. Once the Live Team determines you're ready, your options are to move to Live or close your Express Funded Account.
++Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage or Final Payout to Cash Out. Learn more here !
++​
++Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
+ How long does it take to create a Live Funded Account?
+ 7 to 10 business days. Topstep will notify you as soon as it's ready.
+```
+
+## 2026-12-17T22:37:44Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-10T13:44:32Z` → `2026-12-10T13:44:32Z`
+
+```diff
+--- before (2026-12-11T01:47:29Z)
++++ after (2026-12-17T22:37:44Z)
+@@ -2,7 +2,7 @@
+ Moving to the Live Funded Account® (LFA) isn't automatic — it's earned. And staying there requires the same consistency that got you in. This article covers both the Call Up (moving to Live) and the Call Down (the Shoulder Tap back to a simulated account).
+ 📈 The Call Up — Moving to Live
+-Moving to the Live Funded Account® (LFA) isn’t automatic. It’s earned. Unlike many other firms, we don’t start you off at $0 in your Live account. Your starting balance is 20% of your cumulative XFA balance, capped at your Account Size. If 20% of the capped amount is less than $10,000, Topstep will add in additional funds to get you to the $10,000 minimum.
++Moving to the Live Funded Account® (LFA) isn't automatic. It's earned. Starting December 17, 2026, when you're called up, you choose your path: the Live Funded Account, a Final Payout to Brokerage, or a Final Payout Cash Out.
+ How Traders Are Evaluated for Live
+-Topstep’s Live Account Team continuously monitors trader performance to determine when a trader may be ready to move to Live. Every trader is reviewed individually, so timing varies based on overall performance and history. Traders with Topstep average over $40k in lifetime payouts before being called up to our Live program. 100% of traders called to our Live program have taken a payout during their time with Topstep.
++Topstep's Live Account Team continuously monitors Trader performance to determine when a Trader may be ready to move to Live. Every Trader is reviewed individually, so timing varies based on overall performance and history. Traders with Topstep average over $40k in lifetime Payouts before being called up to our Live program. 100% of Traders called to our Live program have taken a Payout during their time with Topstep.
+ We look at your full trading profile, not just one metric, including:
+ Consistency and overall account behavior
+@@ -11,6 +11,28 @@
+ Payout history and previous call-ups to Live
+ All Live transitions occur at the discretion of the Topstep Live Accounts Team.
+-Are the funds earned in my XFA forfeited when I move to Live?
+-No, the funds you have earned during your XFA trading are used to determine your Live starting balance up to the size of your Live account.
++Your Call Up Options
++Starting December 17, 2026, Traders who are called up get to choose from 3 options :
++Option
++| What It Is
++| What You Get
++1. Topstep Live Funded Account
++| Largest starting balance
++| Up to your Account Size transfers. 20% — or a minimum $10,000*— is available to trade right away and 80% is held in Reserve. Learn more here .
++2. Final payout to Brokerage.
++​
++This option is available to US Traders Only
++| Trade your money without prop rules
++| Same-day** transfer to Brokerage. Final Payout is a percentage of your eligible LFA starting balance + a Brokerage Cash Bonus!
++3. Final Payout to Cash Out
++| Take the win and cash out
++| Final Payout is a percentage of your eligible LFA starting balance. All standard Payout options available. 14-day XFA activation cooldown (no XFA activation for 14 days).
++* Except the $25K Live Funded Account, which has a minimum starting balance of $5,00
++​
++**Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
++👉 Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account. These Traders are not given a Call Up choice at this time and cannot decline the Call Up or choose a Final Payout to Cash Out. Learn more about Pro Accounts and their starting balance in What is a Pro Account?
++Are the funds earned in my Express Funded Account (XFA) forfeited when I move to Live?
++No. If you choose to move to Live, the funds you earned during your XFA trading are used to determine your Live starting balance up to the 20% of the account size, with the other 80% in reserve.
++If you choose final Payout to Brokerage or final Payout to Cash Out, your Final Payout is a percentage of your eligible LFA starting balance.
++Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account. These Traders are not given a Call Up choice at this time. You can learn more about your starting balance in a Pro Account here .
+ What balance will I start with in Live?
+ Your starting balance is 20% of your cumulative XFA balance, capped at your Account Size. If 20% of the capped amount is less than $10,000, Topstep will add in additional funds to get you to the $10,000 minimum. The remaining 80% is held in Reserve and can be unlocked in as few as 4 weeks through consistent trading in our Scale in, Scale up program.
+@@ -41,5 +63,21 @@
+ FAQs
+ Do I need 5 payouts to move to Live?
+-No. All decisions are based on overall performance and Live Account team review. The more payouts you take in your XFA accounts, the more likely you will to be selected for a review to move to Live. Those XFA funds are not forfeit, they are used to determine your starting balance in your Live account.
++No. All decisions are based on overall performance and Live Account team review. The more Payouts you take in your XFA accounts, the more likely you will be selected for a review to move to Live. Those XFA funds are not forfeited. If you choose the LFA, they are used to determine your starting balance and reserve balance . If you choose final Payout to Brokerage or final Payout to Cash Out, your final Payout is a percentage of your eligible LFA starting balance.
++Can I decline a call up to Live?
++Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the LFA, you can choose Final Payout to Brokerage or Final Payout to Cash Out.
++When is my Call Up choice final?
++A Live Funded Account is final once you confirm it. A Final Payout (to Cash Out or Brokerage) is final once you submit your Payout request, and your other Call Up options close.
++Can I decline a call up to a Pro Account
++No, there is no call up choice for Traders in Pro Accounts at this time.
++What's the difference between Final Payout to Brokerage and Final payout to Cash Out?
++Both give you a Final Payout that is a percentage of your eligible LFA starting balance. Final Payout to Brokerage sends it as a same-day cash transfer to Brokerage, plus a Brokerage Cash Bonus. Final Payout to Cash Out uses the standard Payout options and comes with a 14-day XFA activation cooldown.
++Do I need a Topstep Brokerage account to choose Final Payout to Brokerage?
++No. You can open one when you make your choice. Existing Brokerage clients get same-day transfers for requests made before noon CT on a business day. New accounts usually take 24 hours or less to open.
++Can I activate a new XFA after I choose Cash Out?
++Not right away. Cash Out comes with a 14-day XFA activation cooldown. You can't activate an XFA for 14 days. However, you can keep trading Trading Combines and Challenges.
++Is there a cooldown after Final Payout to Brokerage?
++No. The 14-day XFA activation cooldown only applies to Final Payout to Cash Out.
++What if I live in a country that isn't eligible for an LFA?
++You'll be Called Up to a Pro Account. Traders who are not eligible for an LFA due to location restrictions are not given a Call Up choice at this time. Learn more in What is a Pro Account?
+ Will I get a warning before a Shoulder Tap?
+ No. There is no warning before being called down.
+```
+
+## 2026-12-17T22:37:47Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-12-16T16:18:37Z` → `2026-12-17T20:23:21Z`
+
+```diff
+--- before (2026-12-16T18:32:31Z)
++++ after (2026-12-17T22:37:47Z)
+@@ -509,4 +509,5 @@
+ Click Flatten All
+ Click Confirm
++⚠️ Sim and Live accounts are separate: flattening your Sim accounts does not affect your Live Funded Account. On a Live Funded Account, positions close as the closing orders fill.
+ Daily Loss Limit Value Not Showing in Header
+ If the Daily Loss Limit value isn't visible in your account header, try these steps:
+```
+
+## 2026-12-17T22:37:48Z — CHANGED: What is a Pro Account?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14645398-what-is-a-pro-account
+- Page updated: `2026-12-09T17:12:42Z` → `2026-12-09T17:12:42Z`
+
+```diff
+--- before (2026-12-09T19:13:23Z)
++++ after (2026-12-17T22:37:48Z)
+@@ -10,10 +10,14 @@
+ Pro Account Size
+ | Starting Balance
++$25k
++| $5,000
+ $50K
++| $5,000
++$100K
+ | $10,000
+-$100K
+-| $20,000
+ $150K
+-| $30,000
++| $10,000
++$250K
++| $10,000
+ 4. Maximum Loss Limit (MLL)
+ The Maximum Loss Limit in a Pro Account mirrors the Live Funded Account ® Maximum Loss Limit.
+@@ -21,4 +25,6 @@
+ Pro Account Size
+ | Daily Loss Limit
++$25K
++| $500
+ $50K
+ | $1,000
+@@ -27,6 +33,23 @@
+ $150K
+ | $3,000
++$250K
++| $5,000
+ 6. Contract Limits - No Balance Expansion
+-Pro Accounts do not have the Balance Expansion feature available in the Live Funded Account. Balance adjusts only through P&L and Payouts. Pro Accounts are subject to the contract size Scaling Plan .
++Pro Accounts do not have the Balance Expansion feature available in the Live Funded Account. Balance adjusts only through P&L and Payouts.
++​
++Pro Accounts are subject to the contract size Scaling Plan , however, all will start at the Max Contract limit due to starting with a balance of $5,000-$10,000 (depending on account size)
++Account Size
++| Max Contracts (Minis/Micros)
++$25K (No scaling)
++| 3/30
++$50K
++| 5/50
++$100K
++| 10/100
++$150K
++| 15/150
++$250K (mimics $150K Express Funded Account)
++| 15/150
++Learn more about how scaling contract limits work here .
+ Payouts
+ Payout rules are the same as a standard Express Funded Account: 5 or more winning days of $150 (non-consecutive), Payout up to 50% of the account and up to $5,000, and net positive after your first Payout.
+@@ -34,4 +57,6 @@
+ Account Size
+ | Payout Cap
++$25K
++| $1,000
+ $50K
+ | $2,000
+@@ -40,4 +65,6 @@
+ $150K
+ | $5,000
++$250K
++| $10,000
+ Call Up Process
+ Topstep's Live Team will reach out when you're ready to move to a Pro Account. Your XFAs will be closed as part of this process. This is expected and not an error.
+@@ -52,2 +79,4 @@
+ What happens if Live Funded Account access becomes available in my country?
+ Topstep will reach out to notify you if their Live Funded Account policy or live market access changes for your jurisdiction.
++Can I decline a Call Up to a Pro Account?
++No, there's no option to decline a Call Up to a Pro Account at this time.
+```
+
