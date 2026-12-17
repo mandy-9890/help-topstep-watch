@@ -2539,3 +2539,29 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Express Funded Account® 4 articles
 ```
 
+## 2026-12-17T00:41:22Z — ADDED: Purchase Limits
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10370307-purchase-limits
+
+## 2026-12-17T00:42:49Z — REMOVED: Purchase Limits
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10370307-reset-purchase-limits
+
+## 2026-12-17T00:44:23Z — CHANGED: Trade Limits
+
+- Site: `topstepx`
+- URL: https://help.topstepx.com/settings/risk-settings/trade-limits
+- Page updated: `2026-08-18T17:06:57.861Z` → `2026-08-18T17:06:57.861Z`
+
+```diff
+--- before (2026-11-23T15:18:20Z)
++++ after (2026-12-17T00:44:23Z)
+@@ -22,3 +22,3 @@
+ Previous Contract Limits
+ Next Lock Risk Settings
+-Last updated 3 months ago
++Last updated 4 months ago
+```
+
