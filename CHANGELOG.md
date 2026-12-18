@@ -2757,3 +2757,165 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
 +No, there's no option to decline a Call Up to a Pro Account at this time.
 ```
 
+## 2026-12-18T19:22:54Z — CHANGED: Daily Loss Limit in the Trading Combine and Express Funded Account
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10490293-daily-loss-limit-in-the-trading-combine-and-express-funded-account
+- Page updated: `2026-11-23T15:09:16Z` → `2026-11-23T15:09:16Z`
+
+```diff
+--- before (2026-11-23T15:14:41Z)
++++ after (2026-12-18T19:22:54Z)
+@@ -5,7 +5,7 @@
+ Open positions are flattened
+ Pending orders are canceled
+-No new trades until 5 PM CT next session
+-☝️ Account stays eligible for funding. Resume tomorrow.
+-Example: $150K Trading Combine® with a $3,000 DLL. Net P&L hits -$3,000 → auto-liquidated. Back at it tomorrow at 5 PM CT.
++No new trades until the market reopens at 5 PM CT. Monday to Thursday, that is 5 PM CT today. If the DLL triggers on Friday, trading resumes Sunday at 5 PM CT.
++☝️ A DLL lock is a session lock, not a rule violation. No Reset is needed. Account stays eligible for funding.
++Example: $150K Trading Combine® with a $3,000 DLL. Net P&L hits -$3,000 → auto-liquidated. Monday to Thursday, trading resumes at 5 PM CT today. If this happens on a Friday, trading resumes Sunday at 5 PM CT.
+ Set It at Purchase
+ You now have the option to add a Daily Loss Limit at checkout when purchasing a Trading Combine or activating/Reactivating an Express Funded Account.
+```
+
+## 2026-12-18T19:23:18Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-12-16T15:10:11Z` → `2026-12-16T15:10:11Z`
+
+```diff
+--- before (2026-12-16T18:32:33Z)
++++ after (2026-12-18T19:23:18Z)
+@@ -910,5 +910,5 @@
+ | 30 days
+ Purchase Limit
+-| 3 per size per Trader, lifetime.
++| 10 per size per Trader, per month.
+ Funded Activation Fee
+ | Free
+@@ -1371,5 +1371,5 @@
+ PL, HG, and SI cannot be traded. Learn more here .
+ Can I purchase this in addition to my existing Trading Combine or funded account?
+-Yes. You can buy up to 3 of each Best Trading Combine size, no matter how many other Trading Combines you have. This is a lifetime limit. Standard limits still apply: you can hold up to 5 active Express Funded Accounts at one time.
++Yes. You can buy up to 10 of each Best Trading Combine size, no matter how many other Trading Combines you have. This is a monthly limit. Standard limits still apply: you can hold up to 5 active Express Funded Accounts at one time.
+ Example: You have 3 active XFAs. You can activate 2 Best Trading Combine XFAs. Any other passed accounts remain pending until one of your XFAs closes.
+ Who is eligible to purchase this?
+@@ -1396,5 +1396,5 @@
+ Visit the Topstep Labs page . Select Drop #014 and choose your account size before purchasing. Available while units last.
+ What happens if I want a refund?
+-Our standard Topstep Refund Policies apply. Refunded orders still count toward your purchase limit.
++Our standard Topstep Refund Policies apply. Refunded orders still count toward your monthly purchase limit.
+ What are the rules on inactivity?
+ If there are no trades placed for 30 days, the account will close. This applies to both the Trading Combine and the XFA.
+```
+
+## 2026-12-18T19:23:34Z — CHANGED: Am I Eligible to Trade with Topstep?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep
+- Page updated: `2026-12-16T16:44:59Z` → `2026-12-16T16:44:59Z`
+
+```diff
+--- before (2026-12-16T18:32:47Z)
++++ after (2026-12-18T19:23:34Z)
+@@ -31,5 +31,5 @@
+ Central African Republic
+ | Nepal*
+-*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Restricted Region guidelines outlined below.
++*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Elevated Business Risk Regions guidelines outlined below.
+ 👉 Select Traders from these countries may be considered for the Pro Account track rather than the Live Funded Account, based on performance. Learn more →
+ Countries Ineligible to Trade
+@@ -90,5 +90,5 @@
+ Cuba
+ ⚠️ This list can change at any time based on updates from brokerages and other circumstances.
+-Restricted Regions
++Elevated Business Risk Regions
+ Starting December 15, 2026 , new Traders in the countries below can purchase Challenges only.
+ New Traders in these regions:
+@@ -139,5 +139,5 @@
+ | Philippines
+ Brunei
+-*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Restricted Region guidelines outlined below.
++*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Elevated Business Risk Regions guidelines outlined above.
+ ⚠️ This list can change at any time based on updates from brokerages and other circumstances.
+ Eligibility FAQs
+@@ -149,5 +149,5 @@
+ Possibly. Submit a government-issued photo ID proving permanent residency in the eligible country, plus a bank statement from that country. Topstep's Trust team reviews it. Contact Trader Support →
+ What if I'm traveling through an ineligible country?
+-Don't trade while there. Trading from an ineligible country — even briefly — may trigger a review by the Trust team. Similarly, if you initially sign up while traveling through a Restricted Region, you will be limited to Challenge purchases only.
++Don't trade while there. Trading from an ineligible country — even briefly — may trigger a review by the Trust team. Similarly, if you initially sign up while traveling through an Elevated Business Risk Regions, you will be limited to Challenge purchases only.
+ Why are some countries XFA-only and not eligible for Live?
+ Brokerage restrictions prevent Live Funded Account access in certain countries. Those Traders can still earn payouts and build skills in the XFA and Pro Account.
+```
+
+## 2026-12-18T19:23:38Z — CHANGED: Level 1 and Level 2 Market Data
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284120-level-1-and-level-2-market-data
+- Page updated: `2026-12-03T17:06:32Z` → `2026-12-03T17:06:32Z`
+
+```diff
+--- before (2026-11-23T15:15:38Z)
++++ after (2026-12-18T19:23:38Z)
+@@ -1,4 +1,4 @@
+ The Basics
+-Topstep covers Level 1 market data (Top of Book) for all 4 exchanges on Trading Combine® and Express Funded Account® (XFA) accounts at no cost. Level 2 (Depth of Market) is available as an upgrade for $38/month.
++Topstep covers Level 1 market data (Top of Book) for all 4 exchanges on Trading Combine® and Express Funded Account® (XFA) accounts at no cost. Level 2 (Depth of Market) is available as an upgrade for $44/month.
+ Level 1 vs. Level 2 Data
+ | Level 1 (Top of Book)
+@@ -12,6 +12,7 @@
+ Cost
+ | Free (Topstep covers it)
+-| $38/month
++| $44/month + tax
+ The CME requires payment for all market data on simulated accounts. Topstep covers Level 1 for all 4 exchanges at no cost to you.
++⚠️ Starting with your December 31, 2026 renewal, your Level 2 subscription will renew at $44 per month (excl. tax) because CME Group is increasing its Depth of Market data fee on January 1, 2027. No action is needed to keep your data. To stop, cancel from your Billing page at least one day before the end of the month to avoid the next charge.
+ What Is CME Agreement and why do I need to sign it?
+ The CME Market Data Agreement is a legally binding document that lets you access real-time exchange data. As part of signing, you must declare whether you're a professional or non-professional user.
+@@ -29,14 +30,14 @@
+ Click Add Ons .
+ Select Depth of Market Bundle .
+-👉 Important: You'll be charged immediately and Rebilled on the 28th of each month. Data is not pro-rated — you pay the full amount regardless of when you sign up.
++👉 Important: You'll be charged immediately and Rebilled on the last day of each month. Data is not pro-rated — you pay the full amount regardless of when you sign up.
+ FAQs
+ Why is Level 2 Data not free?
+-The CME charges for all market data on simulated accounts. Topstep covers Level 1 for everyone. Level 2 requires an upgrade at $38/month.
++The CME charges for all market data on simulated accounts. Topstep covers Level 1 for everyone. Level 2 requires an upgrade at $44/month.
+ Can I cancel Level 2 Data?
+-Yes, cancel anytime from your Billing page. Cancellation takes effect immediately — you lose access right away. Cancel on the last day you want access.
++Yes, cancel anytime from your Billing page. You'll still have access through the end of the billing period.
+ Is Level 2 Data pro-rated?
+-No. You'll be charged the full $38 regardless of when you sign up. Billing renews on the 28th of each month.
++No. You'll be charged the full $44 regardless of when you sign up. Billing renews on the last day of each month.
+ Can I get a refund for Level 2 Data?
+-No. Once billing is processed, refunds are not issued. Cancel by the 27th to avoid the next charge. You'll automatically move back to Level 1 after cancellation.
++No. Once billing is processed, refunds are not issued. To stop, cancel from your Billing page before the last day of the month to avoid the next charge. You'll automatically move back to Level 1 after cancellation.
+ Do I need to pay for data in an Express Funded Account®?
+ Level 1 is free for all simulated accounts including the XFA. Level 2 requires an upgrade — you can do it anytime from your dashboard.
+```
+
+## 2026-12-18T19:23:46Z — CHANGED: Trading Combine® Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284197-trading-combine-parameters
+- Page updated: `2026-11-19T15:21:46Z` → `2026-11-19T15:21:46Z`
+
+```diff
+--- before (2026-11-23T15:15:51Z)
++++ after (2026-12-18T19:23:46Z)
+@@ -71,4 +71,5 @@
+ Hint: You're never required to trade the maximum. Fewer contracts is always allowed.
+ Position limits can tighten temporarily during high volatility and Tier 1 News Events. See Risk Adjustments: High Risk/High Volatility .
++Once you move to an XFA, your maximum position size is determined by the Scaling Plan. Review the Scaling Plan for details.
+ ⚠️ Please note: The Micro to Mini ratio functionality is available for the Trading Combine and Express Funded Account. It is not currently available for the Live Funded Account® (LFA).
+ Daily Loss Limit
+@@ -107,4 +108,5 @@
+ Trading day hours: The trading day runs from 5:00 PM CT through 3:10 PM CT the next calendar day. Trades placed after 5:00 PM CT (e.g., 6:30 PM CT Tuesday) count toward Wednesday's activity.
+ Profits don't transfer. Money made in the Trading Combine does not carry over to your Express Funded Account.
++XFA parameters differ. Rules like the Scaling Plan apply once you're funded—review the Express Funded Account™ Parameters before trading your XFA.
+ Can I change my account size?
+ No. Account sizes can't be changed after purchase. If your purchase was made within the last 28 days and your account has had no trading activity, contact Trader Support to review your account for a refund so you can purchase the correct size. After 28 days or if any trading has occurred, refunds are not available.
+```
+
