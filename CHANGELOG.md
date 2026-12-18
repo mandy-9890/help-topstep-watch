@@ -2919,3 +2919,106 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  No. Account sizes can't be changed after purchase. If your purchase was made within the last 28 days and your account has had no trading activity, contact Trader Support to review your account for a refund so you can purchase the correct size. After 28 days or if any trading has occurred, refunds are not available.
 ```
 
+## 2026-12-18T22:57:28Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-10T13:44:32Z` → `2026-12-18T20:17:44Z`
+
+```diff
+--- before (2026-12-17T22:37:44Z)
++++ after (2026-12-18T22:57:28Z)
+@@ -13,4 +13,5 @@
+ Your Call Up Options
+ Starting December 17, 2026, Traders who are called up get to choose from 3 options :
++⚠️ Please note: Choosing Option 2 (Final Payout to Brokerage) or Option 3 (Final Payout to Cash Out) forfeits your move to the Live Funded Account® (LFA) for this Call Up.
+ Option
+ | What It Is
+@@ -27,7 +28,6 @@
+ | Take the win and cash out
+ | Final Payout is a percentage of your eligible LFA starting balance. All standard Payout options available. 14-day XFA activation cooldown (no XFA activation for 14 days).
+-* Except the $25K Live Funded Account, which has a minimum starting balance of $5,00
+-​
+-**Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
++* Except the $25K Live Funded Account, which has a minimum starting balance of $5,000
++​ **Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
+ 👉 Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account. These Traders are not given a Call Up choice at this time and cannot decline the Call Up or choose a Final Payout to Cash Out. Learn more about Pro Accounts and their starting balance in What is a Pro Account?
+ Are the funds earned in my Express Funded Account (XFA) forfeited when I move to Live?
+@@ -67,5 +67,5 @@
+ Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the LFA, you can choose Final Payout to Brokerage or Final Payout to Cash Out.
+ When is my Call Up choice final?
+-A Live Funded Account is final once you confirm it. A Final Payout (to Cash Out or Brokerage) is final once you submit your Payout request, and your other Call Up options close.
++A Live Funded Account is final once you confirm it. A Final Payout (to Cash Out or Brokerage) is final once you submit your Payout request— you forfeit your move to Live , and your other Call Up options close.
+ Can I decline a call up to a Pro Account
+ No, there is no call up choice for Traders in Pro Accounts at this time.
+```
+
+## 2026-12-18T22:58:18Z — CHANGED: Staying Outside the 2% Price Limit Zone
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284225-staying-outside-the-2-price-limit-zone
+- Page updated: `2026-11-20T19:52:44Z` → `2026-12-18T20:08:06Z`
+
+```diff
+--- before (2026-11-23T15:16:09Z)
++++ after (2026-12-18T22:58:18Z)
+@@ -6,5 +6,57 @@
+ ➡ Check current CME Price Limits here — they change regularly.
+ 📣 Update: Equity products ES, MES, NQ, MNQ, RTY, M2K, YM, and MYM overnight price limits have expanded from 5% to 7%.
++CME Equity Futures: How Price Limits Work
++Price Limits and Circuit Breakers keep markets orderly when prices move too far or too fast. The CME uses price limits and circuit breakers to slow things down when price reaches certain limits. Overnight (ETH) and Regular Trading Hours (RTH) run on different rules. Know both.
++Quick Definitions
++Term
++| What It Means
++Price limit
++| The most a contract can move from the prior day’s settlement price. The market stays open, but no trades happen beyond the limit.
++Circuit breaker
++| A trigger that pauses trading for a set time so the market can reset. Think "timeout."
++Dynamic circuit breaker (DCB)
++| A circuit breaker that measures the move over a rolling window (usually 1 hour) instead of from a fixed starting point.
++Overnight Session (5:00 PM CT - 8:30 AM CT)
++Both Upside and Downside 7% Price Limit: The market stays open, but prices can't trade beyond the Price Limit.
++Up or Down 3.5% dynamic Circuit Breaker: If a contract moves more than 3.5% within 1 hour, trading pauses for 2 minutes.
++A fast move overnight gets a short pause first. If it keeps going, it hits a hard 7% ceiling or floor. The market never fully closes.
++Regular Trading Hours (RTH) (8:30 AM CT - 4:00 PM CT)
++During RTH, only the Downside Price Limits apply. There are no Upside Price Limits.
++US Equities (NQ, YM, RTY) except ES Futures
++Level
++| What happens
++Down 7%
++| If 7% limit is touched, 2-minute monitoring period begins. If at the end of the monitoring period the market is still at 7% limit, 2-minute trading halt begins . However, if the market is trading above the 7% limit low at the end of the 2 minute monitoring period, there will be no trading halt but limit will be expanded to the 13% level.
++Down 13%
++| If 13% limit is touched, 2-minute monitoring period begins. If at the end of the monitoring period the market is still at 13% limit, 2-minute trading halt begins . However, if the market is trading above the 13% limit low at the end of the 2 minute monitoring period, there will be no trading halt but limit will be expanded to the 20% level.
++Down 20%
++| No trades can take place beyond the 20% Price Limit.
++E-mini S&P 500 Futures (ES) - in coordination with the NYSE Stock Market
++Level
++| What happens
++Down 7%
++| ES will not automatically halt when price limits are hit. If in coordination with the NYSE at the limit low, then a 10-minute trading halt begins. If ES halts, all other US Equities Futures (NQ, YM, & RTY) also halt. Price Limits will expand during the halt to the 13% limit. If ES is not locked limit down at the end of the 2-minute monitoring period, the Price Limit will NOT expand to 13%.
++Down 13%
++| ES will not automatically halt when price limits are hit. If in coordination with the NYSE at the limit low, then a 10-minute trading halt begins. If ES halts, all other US Equities Futures (NQ, YM, & RTY) also halt. Price Limits will expand during the halt to the 20% limit. If ES is not locked limit down at the end of the 2-minute monitoring period, the Price Limit will NOT expand to 20%.
++Down 20%
++| No trades can take place beyond the 20% Price Limit
++From 2:25-3:00 PM CT only the 20% Downside Price Limit applies
++From 3:00-4:00 PM CT there is an Upside Price Limit at 7%
++There is also a Downside Price Limit which is the higher of -7% since 3:00 PM CT OR -20% on the day
++Overnight vs. Regular Trading Hours (RTH) at a glance
++| Overnight (ETH)
++| RTH
++Protection
++| ±7% price limit and 3.5% DCB
++| 7%, 13%, and 20% circuit breakers
++What happens
++| Market stays open, but can only trade up to the Price Limits
++| Trading halts at 7% and 13%. Market closes at 20%.
++Also running in the background
++Price banding: Rejects individual orders priced too far from the last trade.
++Velocity logic: Briefly suspends a market when prices move too far, too fast, in a very short window. Learn more in CME Velocity Logic .
++📑 Source: CME Group: Understanding Price Limits and Circuit Breakers
+ How to Stay Outside the 2% Price Limit
++🎯 Start here: Use the CME Price Limits Indicator, built right into TopstepX™.
+ ☝️ Method 1: Watch % Net Change
+ Add the % Net Change column to the platform’s Quote Board. Stop trading when % Net Change approaches the limit minus 2%.
+```
+
