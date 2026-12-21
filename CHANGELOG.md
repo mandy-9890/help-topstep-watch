@@ -3022,3 +3022,72 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Add the % Net Change column to the platform’s Quote Board. Stop trading when % Net Change approaches the limit minus 2%.
 ```
 
+## 2026-12-21T18:02:27Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-18T20:17:44Z` → `2026-12-18T20:17:44Z`
+
+```diff
+--- before (2026-12-18T22:57:28Z)
++++ after (2026-12-21T18:02:27Z)
+@@ -14,4 +14,6 @@
+ Starting December 17, 2026, Traders who are called up get to choose from 3 options :
+ ⚠️ Please note: Choosing Option 2 (Final Payout to Brokerage) or Option 3 (Final Payout to Cash Out) forfeits your move to the Live Funded Account® (LFA) for this Call Up.
++​
++👉 All three options close your Express Funded Account immediately.
+ Option
+ | What It Is
+```
+
+## 2026-12-21T18:03:09Z — CHANGED: When and What Products Can I Trade?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284206-when-and-what-products-can-i-trade
+- Page updated: `2026-10-28T13:29:17Z` → `2026-10-28T13:29:17Z`
+
+```diff
+--- before (2026-11-23T15:15:56Z)
++++ after (2026-12-21T18:03:09Z)
+@@ -1,3 +1,3 @@
+-Know what you can trade and when. Topstep is a day trading program. All positions must be closed by 3:10 PM CT every weekday. You can resume trading at 5:00 PM CT. No swing trading. No Forex.
++Know what you can trade and when. Topstep is a day trading program. All positions must be closed before 3:10 PM CT every weekday. You can resume trading at 5:00 PM CT. No swing trading. No Forex.
+ Trading Hours
+ Session
+@@ -11,5 +11,5 @@
+ Friday close
+ | 3:10 PM CT (closed till Sunday at 5:00 PM)
+-All open positions and pending orders begin to automatically cancel at 3:10 PM CST. Avoid opening new positions after 3:08 PM CT — Risk Managers begin flattening at that time. It's still your responsibility to be flat by 3:10 PM CT.
++All open positions and pending orders begin to automatically cancel at 3:10 PM CST. Avoid opening new positions after 3:08 PM CT — Risk Managers begin flattening at that time. It's still your responsibility to be flat before 3:10 PM CT.
+ If you're trading a product with an earlier daily close than 3:10 PM CT, you must exit before that product's close.
+ Special Trading Hours
+@@ -96,5 +96,5 @@
+ FAQ
+ Can I swing trade or hold positions overnight?
+-No. All positions must be closed by 3:10 PM CT each weekday. Topstep does not permit holding positions from one session to the next.
++No. All positions must be closed before 3:10 PM CT each weekday. Topstep does not permit holding positions from one session to the next.
+ Can I trade Forex?
+ No. Topstep is a Futures-only program. If you have a Forex background, check out FX Futures as an alternative.
+```
+
+## 2026-12-21T18:03:20Z — CHANGED: Staying Outside the 2% Price Limit Zone
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284225-staying-outside-the-2-price-limit-zone
+- Page updated: `2026-12-18T20:08:06Z` → `2026-12-18T20:08:06Z`
+
+```diff
+--- before (2026-12-18T22:58:18Z)
++++ after (2026-12-21T18:03:20Z)
+@@ -36,7 +36,7 @@
+ | What happens
+ Down 7%
+-| ES will not automatically halt when price limits are hit. If in coordination with the NYSE at the limit low, then a 10-minute trading halt begins. If ES halts, all other US Equities Futures (NQ, YM, & RTY) also halt. Price Limits will expand during the halt to the 13% limit. If ES is not locked limit down at the end of the 2-minute monitoring period, the Price Limit will NOT expand to 13%.
++| ES will not automatically halt when price limits are hit. If in coordination with the NYSE at the limit low, then a 10-minute trading halt begins. If ES halts, all other US Equities Futures (NQ, YM, & RTY) also halt. Price Limits will expand during the halt to the 13% limit.
+ Down 13%
+-| ES will not automatically halt when price limits are hit. If in coordination with the NYSE at the limit low, then a 10-minute trading halt begins. If ES halts, all other US Equities Futures (NQ, YM, & RTY) also halt. Price Limits will expand during the halt to the 20% limit. If ES is not locked limit down at the end of the 2-minute monitoring period, the Price Limit will NOT expand to 20%.
++| ES will not automatically halt when price limits are hit. If in coordination with the NYSE at the limit low, then a 10-minute trading halt begins. If ES halts, all other US Equities Futures (NQ, YM, & RTY) also halt. Price Limits will expand during the halt to the 20% limit.
+ Down 20%
+ | No trades can take place beyond the 20% Price Limit
+```
+
