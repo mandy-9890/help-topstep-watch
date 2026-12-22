@@ -3091,3 +3091,63 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  | No trades can take place beyond the 20% Price Limit
 ```
 
+## 2026-12-22T00:54:32Z — CHANGED: Topstep Holiday Trading Hours
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13350348-topstep-holiday-trading-hours
+- Page updated: `2026-12-08T17:32:31Z` → `2026-12-21T18:43:47Z`
+
+```diff
+--- before (2026-12-08T20:40:26Z)
++++ after (2026-12-22T00:54:32Z)
+@@ -59,5 +59,6 @@
+ Christmas Eve
+ | Thu Dec 24, 2026
+-| 12:00 CT
++| SIM: 12:00 CT
++Live: 11:25 CT
+ | 17:00 CT Sun Dec 27
+ Christmas Day
+```
+
+## 2026-12-22T00:55:00Z — CHANGED: Am I Eligible to Trade with Topstep?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep
+- Page updated: `2026-12-18T17:03:18Z` → `2026-12-18T17:03:18Z`
+
+```diff
+--- before (2026-12-18T19:23:34Z)
++++ after (2026-12-22T00:55:00Z)
+@@ -116,5 +116,5 @@
+ Bahrain
+ | Colombia
+-| Nepal*
++| Nepal
+ | Taiwan
+ Bangladesh
+@@ -126,6 +126,6 @@
+ | Northern Mariana Islands
+ | Trinidad and Tobago*
+-Bolivia*
+-| Hong Kong*
++Bolivia
++| Hong Kong
+ | Palestinian Territories
+ | Uruguay
+@@ -133,11 +133,10 @@
+ | Indonesia
+ | Paraguay
+-| Vietnam*
++| Vietnam
+ Brazil
+ | Peru
+-British Virgin Islands*
++British Virgin Islands
+ | Philippines
+ Brunei
+-*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Elevated Business Risk Regions guidelines outlined above.
+ ⚠️ This list can change at any time based on updates from brokerages and other circumstances.
+ Eligibility FAQs
+```
+
