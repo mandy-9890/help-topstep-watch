@@ -3151,3 +3151,269 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Eligibility FAQs
 ```
 
+## 2026-12-22T20:55:32Z — CHANGED: Live Funded Account Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10657969-live-funded-account-parameters
+- Page updated: `2026-12-17T21:25:16Z` → `2026-12-17T21:25:16Z`
+
+```diff
+--- before (2026-12-17T22:37:30Z)
++++ after (2026-12-22T20:55:32Z)
+@@ -1,4 +1,4 @@
+ The Basics
+-Real capital. Real markets. The Live Funded Account® (LFA) is the big leagues — Topstep's money behind you, no Payout caps, and unlimited growth potential. When the call-up comes, all Express Funded Accounts (XFA) close. This is what you've been working toward.
++Real capital. Real markets. The Live Funded Account® (LFA) is the big leagues — Topstep's money behind you, no Payout caps, and unlimited growth potential. When the call-up comes, Express Funded Accounts (XFA) close. This is what you've been working toward.
+ Live Account Size
+ Your LFA size is based on the average account size (the funded tier of each XFA — $50K, $100K, or $150K — not the current balance) of all active, eligible XFAs with at least 1 Payout. If you haven't requested any Payouts yet, all XFAs are averaged together. The average is rounded up to the nearest tier ($50K, $100K, or $150K).
+@@ -107,7 +107,7 @@
+ Live Funded Account FAQs
+ Can I decline the invitation to move to Live and stay in my XFA?
+-Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage or Final Payout to Cash Out. Learn more here !
++You can decline the call up to live, but your Express Funded Account will close regardless. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage (US Traders only) or Final Payout to Cash Out. Learn more here .
+ ​
+-Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
++​ Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
+ How long does it take to create a Live Funded Account?
+ 7 to 10 business days. Topstep will notify you as soon as it's ready.
+@@ -115,5 +115,5 @@
+ In most cases, only Express Funded Accounts with at least 1 Payout are used to calculate your LFA size. However, if you haven't received any Payouts at the time you're called up, all of your active, eligible Express Funded Accounts will be averaged together instead.
+ Can I have more than one Live Funded Account?
+-You can only have one (1) Live Funded Account active. When you receive a Live Funded Account, all Express Funded Accounts are closed.
++You can only have one (1) Live Funded Account active. When you receive a Live Funded Account, all Express Funded Accounts are closed. ​ Exception: Best Trading Combines , purchased through Labs, do not have a path to Live and therefore those Express Funded Accounts stay open.
+ If I lose my LFA, can I go straight back to an XFA without a Trading Combine?
+ No. You must pass a Trading Combine first. From there, demonstrate consistency in an XFA before being called back up to Live.
+```
+
+## 2026-12-22T20:55:46Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-21T15:03:16Z` → `2026-12-21T15:03:16Z`
+
+```diff
+--- before (2026-12-21T18:02:27Z)
++++ after (2026-12-22T20:55:46Z)
+@@ -16,4 +16,6 @@
+ ​
+ 👉 All three options close your Express Funded Account immediately.
++​
++​ Exception: Best Trading Combines do not have a path to Live and therefore those Express Funded Accounts stay open.
+ Option
+ | What It Is
+```
+
+## 2026-12-22T20:55:47Z — CHANGED: Topstep Pricing and Payment Questions
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- Page updated: `2026-12-06T19:34:42Z` → `2026-12-06T19:34:42Z`
+
+```diff
+--- before (2026-12-07T00:33:07Z)
++++ after (2026-12-22T20:55:47Z)
+@@ -17,4 +17,5 @@
+ Standard Path: Lower monthly cost. $149 Activation Fee charged once per Express Funded Account (XFA) earned. Best for Traders still building consistency.
+ No Activation Fee Path: Higher monthly cost. No fee when you pass. Best for Traders confident they’ll pass in 1–2 attempts.
++Please note: Starting December 16, 2026, you may purchase up to 20 Trading Combines with Daily Loss Limits each month (see Responsible Trading Advantage below). You may purchase up to 5 Trading Combines without Daily Loss Limits each month. Learn more here .
+ Reset Pricing
+ Account Size
+@@ -50,5 +51,5 @@
+ | $599
+ Challenges are one-time purchases. There is no subscription, and no Rebills. There is no fee to activate the Payout Round.
+-Challenges don’t offer Resets. The Starter and Launchpad Challenges are the exception. The Starter Challenge has 2 free Resets in the Challenge Round and the Launchpad Challenge can be Reset once in the Challenge Round for $10.
++Most Challenges don’t offer Resets. The Starter and Launchpad Challenges are the exception. The Starter Challenge has 2 free Resets in the Challenge Round and the Launchpad Challenge can be Reset once in the Challenge Round for $10.
+ Some Challenges are limited to eligible Traders. Learn more in Topstep Challenges .
+ Express Funded Account Activation & Reactivation
+@@ -88,6 +89,6 @@
+ Level 2 (DOM)
+ | Multiple bid/ask levels; required for DOM/Matrix trading
+-| $38/month
+-Level 2 is billed on the 28th of each month and is not prorated.
++| $44/month
++Level 2 data is billed on the last day of each month and is not prorated.
+ To add it: Dashboard → Accounts → Add-Ons → Depth of Market Bundle.
+ ☝ Live Funded Account® (LFA) Traders are subject to Professional Data fees. See the LFA Costs article for details.
+```
+
+## 2026-12-22T20:55:51Z — CHANGED: Topstep Labs
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/15520357-topstep-labs
+- Page updated: `2026-12-18T15:28:24Z` → `2026-12-18T15:28:24Z`
+
+```diff
+--- before (2026-12-18T19:23:18Z)
++++ after (2026-12-22T20:55:51Z)
+@@ -69,5 +69,5 @@
+ Some things to remember
+ ​ 👉 While Topstep Labs offers separate products with unique trading parameters, Express Funded Accounts earned through Labs remain subject to Topstep's overall funded account limits. Traders may have a maximum of five active Express Funded Accounts across standard and Labs offerings. Purchasing or passing a Labs Trading Combine does not guarantee immediate XFA activation eligibility.
+-​ 👉 All Payouts, whether earned through Labs accounts or not, are subject to the 90/10 Profit Split. Learn more here: Payout Policy
++​ 👉 All Payouts, whether earned through Labs accounts or not, are subject to a Profit Split. Learn more here: Payout Policy
+ 👉 It may take up to 30 minutes for your Trading Combine status to reflect as passed in your dashboard.
+ 👉 Purchase Limits listed below cover limits applied at the time of the Labs release. Some Labs offerings (like certain Challenges ) have been moved to permanent offerings with new limits. You can check out the Purchase Limits page for more details.
+@@ -913,4 +913,6 @@
+ Funded Activation Fee
+ | Free
++Live Call Up
++| None - Best Trading Combines do not have a path to Live
+ Phase 2: Express Funded Account (XFA)
+ Parameter
+@@ -942,4 +944,6 @@
+ Expiration
+ | No set expiration. 30-day inactivity still applies.
++Live Call Up
++| None - Best Trading Combines do not have a path to Live
+ 👉 For all Labs offerings, be sure to check the Risk Adjustments article to see how high-risk products and CPI restrictions may affect your account.
+ Frequently Asked Questions
+@@ -1204,5 +1208,5 @@
+ ​
+ ​ Can I Reset my account?
+-Yes. Each Launchpad Challenge is eligible for 2 free Resets. The Reset applies to the Challenge Round only. There are no Resets in the Payout Round.
++Yes. The Launchpad Challenge includes the option to purchase 1 Reset at $10. The Reset applies to the Challenge Round only. There are no Resets in the Payout Round.
+ ​
+ ​ Who is eligible to purchase this?
+```
+
+## 2026-12-22T20:55:56Z — CHANGED: Topstep Challenges
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/18466040-topstep-challenges
+- Page updated: `2026-12-14T18:05:22Z` → `2026-12-14T18:05:22Z`
+
+```diff
+--- before (2026-12-14T21:52:55Z)
++++ after (2026-12-22T20:55:56Z)
+@@ -76,5 +76,5 @@
+ Lifespan
+ | 90 days per round
+-*Except the Starter Challenge and Launchpad Challenge, which both include 2 free Resets.
++*Except the Starter Challenge which includes 2 free Resets. The Launchpad Challenge allows you to purchase 1 Reset for $10.
+ FAQs
+ Where do I find Challenges?
+@@ -85,5 +85,5 @@
+ All Traders, new and existing, can purchase most of our Challenges. However, only Traders who have never purchased with Topstep can purchase the Starter Challenge.
+ Can I buy more than 1 Challenge?
+-For all Challenges except the Starter Challenge, yes. While the Starter Challenge can only be purchased once, you can buy up to 20 of each other type of Challenge per month.
++For all Challenges except the Starter and Launchpad Challenges, yes. While the Starter Challenge and Launchpad Challenge can only be purchased once, you can buy up to 20 of each other type of Challenge per month.
+ How many Challenges can be in the Payout Round at once?
+ Up to 5. That's separate from the 5 Express Funded Account® (XFA) limit. There's no limit on Challenges in the Challenge Round.
+@@ -102,5 +102,5 @@
+ If you hit your Maximum Loss Limit, your Challenge ends. Challenges don't offer Resets, so you'll need to purchase a new one to try again.
+ ​
+-The Starter Challenge and Launchpad Challenge are the exception. They both include 2 free Resets.
++The Starter Challenge and Launchpad Challenge are the exception. The Launchpad offers 1 Reset for purchase at $10. The Starter Challenge includes 2 free Resets.
+ What happens if I want a refund?
+ Our standard Topstep Refund Policies apply.
+```
+
+## 2026-12-22T20:55:58Z — CHANGED: Topstep Limited Products
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/18515544-topstep-limited-products
+- Page updated: `2026-12-02T21:49:32Z` → `2026-12-02T21:49:32Z`
+
+```diff
+--- before (2026-12-03T02:49:37Z)
++++ after (2026-12-22T20:55:58Z)
+@@ -82,5 +82,5 @@
+ $1,499, one time (subject to taxes). No Rebills, no Resets. The Responsible Trading Discount does not apply.
+ What happens after I pass?
+-You move to an Express Funded Account (XFA) with a free activation, on the Standard path. Please note: Traders in an Live Funded Account cannot activate Express Funded Accounts.
++You move to an Express Funded Account (XFA) with a free activation, on the Standard path. Please note: Traders already in an Live Funded Account cannot activate Express Funded Accounts.
+ How do Payouts work?
+ You can request up to $50,000 per Payout, up to $150,000 total. To be eligible for a Payout, you need 5 winning days of $2,000 or more. There is no limit to the number of Payouts you can request, aside from the $150,000 total Payout cap.
+@@ -88,6 +88,6 @@
+ Does the $500K Trading Combine lead to a Live Funded Account® (LFA)?
+ No. The $500K Trading Combine has no path to a Live Funded Account.
+-If I'm already in an Live Funded Account can I still purchase?
+-Just like regular Trading Combines, you can purchase the $500K Trading Combine, but you cannot trade or activate an Express Funded Account if you have a Live Funded Account.
++If I'm already in a Live Funded Account can I still purchase?
++Just like regular Trading Combines, you can purchase the $500K Trading Combine, but you cannot trade or activate an Express Funded Account if you are already in a Live Funded Account.
+ What if I'm moved to Live after I already purchased a $500K Trading Combine?
+ If you purchase a $500K Trading Combine before being moved to Live, you may keep the account, pass and activate an Express Funded Account, and request Payouts.
+```
+
+## 2026-12-22T20:56:06Z — CHANGED: Topstep® Refund Policies
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284117-topstep-refund-policies
+- Page updated: `2026-11-23T16:00:42Z` → `2026-11-23T16:00:42Z`
+
+```diff
+--- before (2026-11-23T15:15:34Z)
++++ after (2026-12-22T20:56:06Z)
+@@ -28,5 +28,5 @@
+ No refunds on Reset purchases — including accidentally resetting the wrong account or resetting the same account twice. Double-check your account number before resetting.
+ Level 2 Depth of Market Data
+-Depth of Market Data activates immediately upon purchase and Rebills monthly on the 28th day of the month for $38. Nonrefundable. Cancel anytime from your dashboard.
++Depth of Market Data activates immediately upon purchase and rebills monthly on the last day of the month for $44. Nonrefundable. Cancel anytime from your dashboard.
+ Activation Fee
+ No refunds on Activation Fee purchases, including accidental activations. Confirm the account name before paying.
+```
+
+## 2026-12-22T20:56:10Z — CHANGED: What is a Reset?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284128-what-is-a-reset
+- Page updated: `2026-11-25T14:35:09Z` → `2026-11-25T14:35:09Z`
+
+```diff
+--- before (2026-11-25T14:46:58Z)
++++ after (2026-12-22T20:56:10Z)
+@@ -36,5 +36,5 @@
+ Topstep sometimes offers free Resets on TopstepTV and through the newsletter. Subscribe to stay in the loop.
+ Are there Resets in Challenges?
+-Most Challenges do not offer the option to Reset. However, the Starter Challenge and Launchpad Challenges are the only exceptions, and each comes with 2 free Resets.
++Most Challenges do not offer the option to Reset. However, the Starter Challenge and Launchpad Challenges are the only exceptions. The Launchpad Challenge allows 1 Reset for purchase, at $10. The Starter Challenge include 2 free Resets.
+ ​
+ A Reset in a Challenge returns your account to its starting balance and clears its previous rule violations. Since there's no subscription fee in Topstep Challenges, Resets do not affect Rebill dates. As a reminder:
+```
+
+## 2026-12-22T20:56:30Z — CHANGED: Topstep Payout Policy
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284233-topstep-payout-policy
+- Page updated: `2026-11-24T20:04:01Z` → `2026-11-24T20:04:01Z`
+
+```diff
+--- before (2026-11-24T20:19:59Z)
++++ after (2026-12-22T20:56:30Z)
+@@ -138,4 +138,5 @@
+ | 5-10 business days
+ | $30
++Note: ACH payouts are available exclusively to U.S. traders with U.S.-based bank accounts. Non-U.S. traders cannot use ACH even if they have a U.S. bank account. For wire transfers, non-U.S. traders must use a bank account held outside the United States and ensure accurate bank details, including SWIFT/BIC codes, routing numbers, and account numbers.
+ * If requested by 12 pm CT
+ **Please note: No Topstep fee for Aeropay, but your bank or those services may charge their own fees. Processing times are estimates and exclude weekends and holidays. Internal approval can take 1-3 business days.
+@@ -166,5 +167,5 @@
+ Prohibited Trading Strategies
+ What tax forms are required?
+-W-9 for US persons, W-8BEN for non-US persons. Submitted as part of the Payout request process.
++W-9 for US persons, W-8BEN for non-US persons. Submitted as part of the Payout request process. Forms must be completed using English characters only. Forms containing non-English characters will be rejected and must be resubmitted. Use the email address associated with your Topstep profile when submitting forms.
+ Can my Payout go to a third-party bank account?
+ No. Payouts can only be sent to a bank account in your own name.
+@@ -190,4 +191,6 @@
+ What happens to copy trading during a Payout?
+ Your copy-trading connection is automatically disabled while a Payout processes. Once the deduction is complete and your balance updates, you must manually re-enable it.
++What happens if a payout is returned due to incorrect bank details?
++If a Payout fails due to incorrect bank details, you’ll receive an email and be able to update your banking information from your dashboard.
+ How do Payouts work across multiple XFAs?
+ Each XFA follows its own Payout Policy independently. Requests from one account don't affect another.
+```
+
+## 2026-12-22T20:57:14Z — CHANGED: Concurrent Sessions Limit
+
+- Site: `topstepx`
+- URL: https://help.topstepx.com/getting-started/concurrent-sessions-limit
+- Page updated: `2026-02-25T14:05:26.075Z` → `2026-02-25T14:05:26.075Z`
+
+```diff
+--- before (2026-11-23T15:17:29Z)
++++ after (2026-12-22T20:57:14Z)
+@@ -4,3 +4,3 @@
+ Previous TopstepX Help Center
+ Next Custom Layouts
+-Last updated 9 months ago
++Last updated 10 months ago
+```
+
