@@ -3417,3 +3417,38 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
 +Last updated 10 months ago
 ```
 
+## 2026-12-23T20:20:16Z — CHANGED: Getting Started with the Topstep Dashboard
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10513413-getting-started-with-the-topstep-dashboard
+- Page updated: `2026-09-23T21:12:09Z` → `2026-09-23T21:12:09Z`
+
+```diff
+--- before (2026-11-23T15:14:44Z)
++++ after (2026-12-23T20:20:16Z)
+@@ -24,5 +24,5 @@
+ Your Topstep username
+ Last 4 digits of the card on file
+-This verifies your identity so we can process the request quickly. Review our Single Profile Policy below before reaching out.
++This verifies your identity so we can process the request quickly. Review our Single Profile Policy below before reaching out. If you are in a Live Funded Account, your email address cannot be changed.
+ Please note: this process covers email address updates only; it does not apply to converting a Google/social login to an email login, which is not currently supported.
+ Changing Your Name
+```
+
+## 2026-12-23T20:20:19Z — CHANGED: Live Funded Account Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10657969-live-funded-account-parameters
+- Page updated: `2026-12-22T16:58:05Z` → `2026-12-22T16:58:05Z`
+
+```diff
+--- before (2026-12-22T20:55:32Z)
++++ after (2026-12-23T20:20:19Z)
+@@ -143,3 +143,4 @@
+ Can I have Trading Combines while I have a Live Funded Account?
+ Yes. You can have Trading Combines while actively trading a Live Funded Account. The restriction is only on activation — a passed Trading Combine cannot be activated into an Express Funded Account while your Live Funded Account is active. That option becomes available again if the Live Funded Account is lost.
+-Tip: You can duplicate trades across multiple accounts using a trade copier. Learn more here .
++Can I change the email address tied to my profile while in a Live Funded Account?
++No, we're not able to update your email address once you're transferred to a Live Funded Account. If your Live Funded Account closes, we can update your email address at that time.
+```
+
