@@ -3916,3 +3916,69 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
 +Last updated 10 months ago
 ```
 
+## 2026-12-28T21:17:00Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-22T16:42:07Z` → `2026-12-22T16:42:07Z`
+
+```diff
+--- before (2026-12-22T20:55:46Z)
++++ after (2026-12-28T21:17:00Z)
+@@ -13,5 +13,5 @@
+ Your Call Up Options
+ Starting December 17, 2026, Traders who are called up get to choose from 3 options :
+-⚠️ Please note: Choosing Option 2 (Final Payout to Brokerage) or Option 3 (Final Payout to Cash Out) forfeits your move to the Live Funded Account® (LFA) for this Call Up.
++⚠️ Please note: Choosing Option 2 (Final Payout to Brokerage) or Option 3 (Final Payout to Cash Out) forfeits your move to the Live Funded Account® (LFA), or a Pro Account for this Call Up.
+ ​
+ 👉 All three options close your Express Funded Account immediately.
+@@ -34,9 +34,9 @@
+ * Except the $25K Live Funded Account, which has a minimum starting balance of $5,000
+ ​ **Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
+-👉 Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account. These Traders are not given a Call Up choice at this time and cannot decline the Call Up or choose a Final Payout to Cash Out. Learn more about Pro Accounts and their starting balance in What is a Pro Account?
++👉 Traders in countries not eligible for an LFA will see the option to select a Pro Account in place of Option 1. Learn more about Pro Accounts and their starting balance in What is a Pro Account?
+ Are the funds earned in my Express Funded Account (XFA) forfeited when I move to Live?
+ No. If you choose to move to Live, the funds you earned during your XFA trading are used to determine your Live starting balance up to the 20% of the account size, with the other 80% in reserve.
+ If you choose final Payout to Brokerage or final Payout to Cash Out, your Final Payout is a percentage of your eligible LFA starting balance.
+-Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account. These Traders are not given a Call Up choice at this time. You can learn more about your starting balance in a Pro Account here .
++Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account in place of a Live Funded Account.
+ What balance will I start with in Live?
+ Your starting balance is 20% of your cumulative XFA balance, capped at your Account Size. If 20% of the capped amount is less than $10,000, Topstep will add in additional funds to get you to the $10,000 minimum. The remaining 80% is held in Reserve and can be unlocked in as few as 4 weeks through consistent trading in our Scale in, Scale up program.
+```
+
+## 2026-12-28T21:17:04Z — CHANGED: What is a Pro Account?
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14645398-what-is-a-pro-account
+- Page updated: `2026-12-17T21:24:56Z` → `2026-12-17T21:24:56Z`
+
+```diff
+--- before (2026-12-17T22:37:48Z)
++++ after (2026-12-28T21:17:04Z)
+@@ -80,3 +80,3 @@
+ Topstep will reach out to notify you if their Live Funded Account policy or live market access changes for your jurisdiction.
+ Can I decline a Call Up to a Pro Account?
+-No, there's no option to decline a Call Up to a Pro Account at this time.
++Yes. Starting on December 28, 2026, you can choose how you take your Call Up. You can decline the Call Up to live, and select a Final Payout to Cash Out, or you can be called up to a Pro Account. Both options will close your Express Funded Account. Learn more here .
+```
+
+## 2026-12-28T21:17:47Z — CHANGED: Topstep Payout Policy
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284233-topstep-payout-policy
+- Page updated: `2026-12-22T18:20:05Z` → `2026-12-22T18:20:05Z`
+
+```diff
+--- before (2026-12-22T20:56:30Z)
++++ after (2026-12-28T21:17:47Z)
+@@ -191,6 +191,7 @@
+ What happens to copy trading during a Payout?
+ Your copy-trading connection is automatically disabled while a Payout processes. Once the deduction is complete and your balance updates, you must manually re-enable it.
+-What happens if a payout is returned due to incorrect bank details?
++What happens if a Payout is returned due to incorrect bank details?
+ If a Payout fails due to incorrect bank details, you’ll receive an email and be able to update your banking information from your dashboard.
++Please note that a $50 bank fee may apply for returned Payouts, so double-checking your details before submitting helps avoid any unexpected charges.
+ How do Payouts work across multiple XFAs?
+ Each XFA follows its own Payout Policy independently. Requests from one account don't affect another.
+```
+
