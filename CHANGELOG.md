@@ -3982,3 +3982,156 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Each XFA follows its own Payout Policy independently. Requests from one account don't affect another.
 ```
 
+## 2026-12-29T19:25:07Z — CHANGED: Purchase Limits
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10370307-purchase-limits
+- Page updated: `2026-12-16T16:47:37Z` → `2026-12-16T16:47:37Z`
+
+```diff
+--- before (2026-12-17T00:41:22Z)
++++ after (2026-12-29T19:25:07Z)
+@@ -2,5 +2,5 @@
+ Purchase Limits
+ 20 Trading Combines with Daily Loss Limits per calendar month
+-5 Trading Combines without Daily Loss Limits per calendar moth
++5 Trading Combines without Daily Loss Limits per calendar month
+ 2 Resets per account per calendar day
+ 20 Challenges, of each type, per calendar month
+```
+
+## 2026-12-29T19:25:14Z — CHANGED: Live Funded Account Parameters
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/10657969-live-funded-account-parameters
+- Page updated: `2026-12-23T19:58:49Z` → `2026-12-23T19:58:49Z`
+
+```diff
+--- before (2026-12-23T20:20:19Z)
++++ after (2026-12-29T19:25:14Z)
+@@ -109,5 +109,5 @@
+ You can decline the call up to live, but your Express Funded Account will close regardless. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage (US Traders only) or Final Payout to Cash Out. Learn more here .
+ ​
+-​ Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
++Please note: Starting December 28, 2026, Traders called up to a Pro Account choose between the Pro Account and a Final Payout to Cash Out. You can learn more about Pro Accounts here .
+ How long does it take to create a Live Funded Account?
+ 7 to 10 business days. Topstep will notify you as soon as it's ready.
+```
+
+## 2026-12-29T19:25:29Z — CHANGED: Live Funded Account Call Up and Call Down Process
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
+- Page updated: `2026-12-28T20:58:23Z` → `2026-12-28T20:58:23Z`
+
+```diff
+--- before (2026-12-28T21:17:00Z)
++++ after (2026-12-29T19:25:29Z)
+@@ -34,9 +34,10 @@
+ * Except the $25K Live Funded Account, which has a minimum starting balance of $5,000
+ ​ **Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
++*** Choosing Final Payout to Brokerage or Final Payout to Cash Out pays out a portion of your eligible LFA starting balance. Once issued, your Express Funded Account closes and no remaining balance is available.
+ 👉 Traders in countries not eligible for an LFA will see the option to select a Pro Account in place of Option 1. Learn more about Pro Accounts and their starting balance in What is a Pro Account?
+ Are the funds earned in my Express Funded Account (XFA) forfeited when I move to Live?
+ No. If you choose to move to Live, the funds you earned during your XFA trading are used to determine your Live starting balance up to the 20% of the account size, with the other 80% in reserve.
+ If you choose final Payout to Brokerage or final Payout to Cash Out, your Final Payout is a percentage of your eligible LFA starting balance.
+-Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account in place of a Live Funded Account.
++Traders who are not eligible for an LFA due to location restrictions will see the option to select a Pro Account in place of a Live Funded Account, or they can choose a Final Payout to Cash Out.
+ What balance will I start with in Live?
+ Your starting balance is 20% of your cumulative XFA balance, capped at your Account Size. If 20% of the capped amount is less than $10,000, Topstep will add in additional funds to get you to the $10,000 minimum. The remaining 80% is held in Reserve and can be unlocked in as few as 4 weeks through consistent trading in our Scale in, Scale up program.
+@@ -73,5 +74,5 @@
+ A Live Funded Account is final once you confirm it. A Final Payout (to Cash Out or Brokerage) is final once you submit your Payout request— you forfeit your move to Live , and your other Call Up options close.
+ Can I decline a call up to a Pro Account
+-No, there is no call up choice for Traders in Pro Accounts at this time.
++Yes. Starting December 28, 2026, Traders called up to a Pro Account can choose a Final Payout to Cash Out instead. Both options close your Express Funded Accounts. Traders called up to a Pro Account before December 28, 2026 stay in their Pro Account and don’t have this choice.
+ What's the difference between Final Payout to Brokerage and Final payout to Cash Out?
+ Both give you a Final Payout that is a percentage of your eligible LFA starting balance. Final Payout to Brokerage sends it as a same-day cash transfer to Brokerage, plus a Brokerage Cash Bonus. Final Payout to Cash Out uses the standard Payout options and comes with a 14-day XFA activation cooldown.
+@@ -83,5 +84,5 @@
+ No. The 14-day XFA activation cooldown only applies to Final Payout to Cash Out.
+ What if I live in a country that isn't eligible for an LFA?
+-You'll be Called Up to a Pro Account. Traders who are not eligible for an LFA due to location restrictions are not given a Call Up choice at this time. Learn more in What is a Pro Account?
++Starting December 28, 2026, when you’re called up you choose between a Pro Account and a Final Payout to Cash Out. Final Payout to Brokerage is available to US Traders only. Learn more in What is a Pro Account?
+ Will I get a warning before a Shoulder Tap?
+ No. There is no warning before being called down.
+```
+
+## 2026-12-29T19:26:21Z — CHANGED: Topstep Payout Policy
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284233-topstep-payout-policy
+- Page updated: `2026-12-28T16:29:20Z` → `2026-12-28T16:29:20Z`
+
+```diff
+--- before (2026-12-28T21:17:47Z)
++++ after (2026-12-29T19:26:21Z)
+@@ -16,4 +16,6 @@
+ 90/10 split
+ | 90/10 split
++*Caps above are for Standard Trading Combines. Static Trading Combines, originally offered as part of our Topstep Labs products, have increased caps which are listed below.
++​
+ ⚠️ Note for traders who joined the new Topstep dashboard before January 12, 2026: You receive 100% of your first $10,000 in lifetime profits. After that, the 90/10 split applies. Payouts from the Legacy dashboard do not contribute to the first $10K.
+ Payout caps by account size
+@@ -25,13 +27,22 @@
+ | $2,000
+ | $3,000
+-$100K
+-| $3,000
+-| $4,000
++$50K Static
++| $8,000
++| $8,000
++$100K
++| $3,000
++| $4,000
++$100K Static
++| $10,000
++| $10,000
+ $150K
+ | $5,000
+ | $6,000
++$150K Static
++| $12,000
++| $12,000
+ 👉 Payout caps apply to XFA accounts only. Live Funded Account Payouts are not capped. Another reason Live is the goal — no ceiling, no clock, no limit on the upside.
+ Remember: The XFA isn't where you run up stats. Take your Payouts, stay consistent, and position yourself for Live — where there are no caps and no ceiling on what you can earn.
+-⏰ Limited Time Offering: Add a Daily Loss Limit (DLL) at checkout in the Trading Combine, and increase your Payout Cap once you pass and activate an Express Funded Account. Available starting at 3:30 PM CT on Tuesday, June 2nd.
++⏰ Limited Time Offering: Add a Daily Loss Limit (DLL) at checkout in the Trading Combine, and increase your Payout Cap once you pass and activate an Express Funded Account. Available starting at 3:30 PM CT on Tuesday, June 2nd, 2026.
+ ​
+ Traders who voluntarily add a Daily Loss Limit to their account unlock double per-request payout caps. No DLL added = current caps remain unchanged.
+@@ -64,16 +75,5 @@
+ | $6,000
+ | $12,000
+-Limited Time Offering: Payout Cap Increase FAQs
+-Is this available for all Traders?
+-Yes! All Traders who make a new Trading Combine purchase and add a Daily Loss Limit (DLL) at checkout will receive the increased Payout cap, during this limited time offering beginning at 3:30 PM CT on Tuesday, June 2nd.
+-​
+-​ Why is this a limited-time offering, and how long will this last?
+-We're always looking for new ways to reward responsible trading — this is one of them. Keep an eye on our social channels to find out when this offer will expire and what is coming up next.
+-If I add a DLL at checkout during Express Funded Account activation or Reactivation, will I still get the increased Payout cap?
+-No. Only if you already added the DLL when you purchased your Trading Combine. Adding it at the XFA stage doesn't unlock the higher cap.
+-If I already added a Daily Loss Limit before this release, will I see an increased Payout cap?
+-No — the increased cap is only available on new Trading Combine purchases. That said, the DLL still protects you. 63% of Traders lost their Combine on day 1. It's worth having.
+-Does this apply to both Trading Combine paths?
+-Yes — Standard and Consistency both qualify.
++Please note: Static Trading Combines have a set cap (listed above) and do not include a Responsible Trading Advantage discount.
+ Express Funded Account Standard
+ To request a Payout, you must meet both requirements:
+@@ -204,8 +204,14 @@
+ $50K
+ | $2,000
+-$100K
+-| $3,000
++$50K Static
++| $2,000
++$100K
++| $3,000
++$100K Static
++| $4,000
+ $150K
+ | $4,500
++$150K Static
++| $6,000
+ What is the $5K Payout Club and how does it work?
+ Once you reach $5K in lifetime Payouts across all accounts, you'll be eligible to purchase the exclusive $5K Payout Club hat. You'll receive an email with a link to purchase. This is an optional offer for qualifying Traders!
+```
+
