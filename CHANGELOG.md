@@ -4155,3 +4155,53 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Instant payments are available for XFA Payouts through Aeropay Real-time Payments (RTP).
 ```
 
+## 2026-12-30T21:34:42Z — CHANGED: TopstepX™
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/14434175-topstepx
+- Page updated: `2026-12-17T20:23:21Z` → `2026-12-30T18:13:52Z`
+
+```diff
+--- before (2026-12-17T22:37:47Z)
++++ after (2026-12-30T21:34:42Z)
+@@ -43,13 +43,13 @@
+ Contracts are automatically rolled over during the daily market close window (4:00 PM – 5:00 PM CST) based on an internal algorithm to determine the optimal time to roll active contracts prior to the next trading day based on volume, open interest, and expiration dates.
+ Layouts
+-Essential Layout
++TopstepX Lite Layout
+ A streamlined workspace built to give new Traders a cleaner, simpler view right out of the box.
+-Brand new Traders get Essentials by default after launch on Dec. 9, 2026. Existing Traders keep the Default layout and can switch Essentials on anytime.
+-Switch layouts anytime from the top-right layout dropdown → Select Layout → choose LAYOUT | Essentials or the full layout ( LAYOUT | Default , or LAYOUT | Advanced for traders who joined after Dec. 9, 2026).
++Brand new Traders get TopstepX Lite by default after launch on Dec. 9, 2026. Existing Traders keep the Default layout and can switch TopstepX Lite on anytime.
++Switch layouts anytime from the top-right layout dropdown → Select Layout → choose LAYOUT | TopstepX Lite or the full layout ( LAYOUT | Default , or LAYOUT | Advanced for traders who joined after Dec. 9, 2026).
+ Opens to a 5-minute Nasdaq chart with a simplified top toolbar to reduce clutter.
+ Includes TopstepTV in the bottom left, a Positions & Orders tab, and an Order Book with Position Brackets enabled.
+ Uses a simplified order card with Buy , Flatten All , and Cancel All buttons, plus Close Position once you're in a trade.
+ Automatically links your order card to the chart so you don't have to set up color linking manually.
+-Need the full setup while in Essentials ? Open the Essentials dropdown and select Show all tools to bring back Hotkeys, Join , Reverse , Bid , and Ask buttons, manual color linking, and the full chart toolbar.
++Need the full setup while in TopstepX Lite ? Open the TopstepX Lite dropdown (top right) and select Show all tools to bring back Hotkeys, Join , Reverse , Bid , and Ask buttons, manual color linking, and the full chart toolbar.
+ 👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
+ Custom Layouts
+@@ -57,6 +57,6 @@
+ Adjust your layout → "draft" appears next to the layout name.
+ Click Save Layout to keep changes, or Save as New Layout to create a new one.
+-Reset Layout restores the selected layout's original setup (for example, resetting while in Essentials restores the default Essentials workspace).
+-Built-in layouts: Switch between Essentials and the full layout ( Default , or Advanced for traders who joined after Dec. 9, 2026) anytime from the top-right layout dropdown → Select Layout .
++Reset Layout restores the selected layout's original setup (for example, resetting while in TopstepX Lite restores the default TopstepX Lite workspace).
++Built-in layouts: Switch between TopstepX Lite and the full layout ( Default , or Advanced for traders who joined after Dec. 9, 2026) anytime from the top-right layout dropdown → Select Layout .
+ Delete Layout removes a saved layout you don't need anymore.
+ Multiple windows: Pop out multiple windows by clicking the double-square icon in the top-right corner. Once a new window or tab opens, you can maximize individual components (Chart, DOM, Quotes, etc.) by clicking the square icon in the top-right corner of that section. There is no limit to the number of windows you can have open at once.
+@@ -125,4 +125,5 @@
+ Turning off the Trade Copier mid-trade will immediately flatten all Follower accounts.
+ Only one Trade Copier group (one Lead and its Followers) can be set up at a time. Setting up a new group replaces the previous one.
++There's no limit to the number of accounts you can copy trade at once.
+ Linking / Unlinking
+ If the Lead hits its Daily Loss Limit or is auto-liquidated, all Follower accounts are flattened with it and no further trades copy while the Lead is locked out. The accounts stay linked — copying resumes when the Lead can trade again. You may unlink the accounts manually to trade the followers separately.
+@@ -136,4 +137,5 @@
+ Follower accounts support a Personal Daily Loss Limit (PDLL) and/or Personal Daily Profit Target (PDPT). Trade Limits, Symbol Blocks, and Contract Limits are not available on Follower accounts.
+ Where to find Settings: In TopstepX, Settings is the gear icon on the left side of the screen.
++​
+ Setting Up the Trade Copier
+ Go to Settings → Copy Trading .
+```
+
