@@ -4135,3 +4135,23 @@ Baseline captured 2026-11-23: 145 pages (61 Topstep + 84 TopstepX). No changes d
  Once you reach $5K in lifetime Payouts across all accounts, you'll be eligible to purchase the exclusive $5K Payout Club hat. You'll receive an email with a link to purchase. This is an optional offer for qualifying Traders!
 ```
 
+## 2026-12-30T00:54:21Z — CHANGED: Topstep Payout Policy
+
+- Site: `topstep`
+- URL: https://help.topstep.com/en/articles/8284233-topstep-payout-policy
+- Page updated: `2026-12-28T16:29:20Z` → `2026-12-29T20:44:02Z`
+
+```diff
+--- before (2026-12-29T19:26:21Z)
++++ after (2026-12-30T00:54:21Z)
+@@ -148,6 +148,7 @@
+ Aeropay is a Pay by Bank service for U.S. domestic Traders. Link your bank account and receive approved Payouts directly, with real-time payment processing after approval.
+ Instant payments are subject to your bank's support of real-time transactions. If your bank doesn't support it, funds may take 1-3 business days.
+-How do I link my bank account? In your Topstep Dashboard, select Aeropay as your Payout method. You'll be redirected to Aeropay's proprietary bank-link flow and authenticate through Aerosync.
++How do I link my bank account? In your Topstep Dashboard, select Aeropay as your Payout method. You'll be redirected to Aeropay's proprietary bank-link flow and authenticate through Aerosync. If you need to unlink and re-link your bank for any reason, you can visit the Aeropay website and sign in with your phone number to complete this process.
+ Is my banking information secure? Yes. The setup uses Aerosync's authentication flow and data encryption. No banking credentials are stored in Topstep's system.
++Having trouble with Aeropay? Contact Aeropay at support@aeropay.com or use their chat feature Monday-Friday 8am-1am CT.
+ A few things to note:
+ Instant payments are available for XFA Payouts through Aeropay Real-time Payments (RTP).
+```
+
